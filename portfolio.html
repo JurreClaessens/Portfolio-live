@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="nl-BE">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Stage- en schoolprojecten van Jurre Claessens rond netwerken, monitoring, support, webontwikkeling en serverbeheer" />
+    <title>Portfolio | Jurre Claessens</title>
+    <link rel="stylesheet" href="./CSS/input.css" />
+    <link rel="stylesheet" href="./CSS/tailwind.css" />
+  </head>
+  <body class="m-0 bg-slate-950 font-sans text-slate-900">
+    <section
+      aria-label="Portfoliopagina"
+      class="mx-2.5 my-2.5 min-h-[calc(100vh-20px)] border border-slate-800 bg-white sm:mx-4 sm:my-4 lg:mx-auto lg:my-5 lg:max-w-7xl"
+    >
+      <header
+        class="flex flex-wrap items-center gap-4 border-b border-slate-800 p-3.5 sm:gap-10 sm:px-6"
+      >
+        <a
+          class="h-12 w-12 overflow-hidden rounded-full border border-slate-800"
+          href="./index.html"
+          aria-label="Naar de homepagina"
+        >
+          <img class="h-full w-full object-cover" src="./images/jurre-claessens-logo.jpg" alt="Logo van Jurre Claessens" />
+        </a>
+        <nav
+          aria-label="Hoofdnavigatie"
+          class="order-2 grid w-full grid-cols-2 border border-slate-800 sm:order-none sm:ml-auto sm:flex sm:w-auto sm:border-0"
+        >
+          <a
+            class="border-b border-r border-slate-300 px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm"
+            href="./index.html"
+            >Home</a
+          >
+          <a
+            class="border-b border-slate-300 bg-brand-600 text-white px-2 py-2.5 text-center text-xs sm:border sm:border-slate-800 sm:px-3.5 sm:text-sm"
+            href='./portfolio.html'
+            >Portfolio</a
+          >
+          <a
+            class="border-r border-slate-300 px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm"
+            href="./project.html"
+            >Project</a
+          >
+          <a
+            class="px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm"
+            href="./contact.html"
+            >Contact</a
+          >
+        </nav>
+      </header>
+
+      <section
+        aria-label="Hoofdinhoud"
+        class="grid lg:grid-cols-[minmax(0,1fr)_260px]"
+      >
+        <main class="min-w-0 lg:border-r lg:border-slate-800">
+          <section
+            class="min-h-[280px] border-b border-slate-800 px-5 py-12 sm:px-8 md:px-10 md:py-14 lg:px-12 lg:py-16"
+          >
+            <p class="mb-6 text-[10px] tracking-widest text-slate-600">
+              PORTFOLIO
+            </p>
+            <h1 class="mb-3.5 text-4xl font-medium sm:text-5xl lg:text-7xl">
+              Mijn projecten
+            </h1>
+            <p class="max-w-2xl text-lg leading-relaxed text-slate-600">
+              Zes stage- en schoolprojecten waarin infrastructuur, monitoring,
+              support en ontwikkeling samenkomen.
+            </p>
+          </section>
+
+          <section class="px-5 py-10 sm:px-8 md:px-10 lg:px-12">
+            <section aria-label="Projecten" class="grid gap-5 md:grid-cols-2">
+              <article class="border border-slate-800 p-3 sm:p-4">
+                <figure
+                  class="relative mb-5 grid aspect-[16/10] place-items-center overflow-hidden border border-slate-800 bg-slate-100"
+                >
+                  <img class="absolute inset-0 h-full w-full object-cover" src="./images/projects/network-alarm-card.jpg" alt="Blauwe netwerkkabels in een patchkast" loading="lazy" />
+                  <figcaption class="sr-only">Netwerkbekabeling voor een infrastructuurupgrade. Foto door Jordan Harrison via Unsplash.</figcaption>
+                </figure>
+                <small class="text-[9px] text-slate-600"
+                  >PROJECT 01 · STAGE / INFRASTRUCTUUR</small
+                >
+                <h2 class="my-2.5 text-xl font-medium">Netwerk- en alarmeringsupgrade</h2>
+                <p class="mb-5 text-sm leading-relaxed text-slate-600">
+                  Tijdens mijn stage in een woonzorgcentrum bracht ik de
+                  patchingen voor een nieuw alarmeringssysteem in kaart, voerde
+                  ik ze uit en testte ik het systeem grondig.
+                </p>
+                <a
+                  class="block w-full border border-slate-800 px-4 py-3 text-center text-sm hover:bg-brand-50"
+                  href="./project.html"
+                  >Meer informatie →</a
+                >
+              </article>
+              <article class="border border-slate-800 p-3 sm:p-4">
+                <figure
+                  class="relative mb-5 grid aspect-[16/10] place-items-center overflow-hidden border border-slate-800 bg-slate-100"
+                >
+                  <img class="absolute inset-0 h-full w-full object-cover" src="./images/projects/uptime-dashboard.jpg" alt="Monitoringdashboard met grafieken op een laptopscherm" loading="lazy" />
+                  <figcaption class="sr-only">Dashboard voor servermonitoring. Foto door Luke Chesser via Unsplash.</figcaption>
+                </figure>
+                <small class="text-[9px] text-slate-600"
+                  >PROJECT 02 · MONITORING</small
+                >
+                <h2 class="my-2.5 text-xl font-medium">Dashboard voor serveruptime</h2>
+                <p class="mb-5 text-sm leading-relaxed text-slate-600">
+                  Geïnspireerd door een dashboard op mijn stage bouwde ik met
+                  Uptime Kuma een monitoringomgeving voor print-, intranet-,
+                  web- en back-upservers.
+                </p>
+                <a
+                  class="block w-full border border-slate-800 px-4 py-3 text-center text-sm hover:bg-brand-50"
+                  href="./project-uptime.html"
+                  >Meer informatie →</a
+                >
+              </article>
+              <article class="border border-slate-800 p-3 sm:p-4">
+                <figure
+                  class="relative mb-5 grid aspect-[16/10] place-items-center overflow-hidden border border-slate-800 bg-slate-100"
+                >
+                  <img class="absolute inset-0 h-full w-full object-cover" src="./images/projects/helpdesk-card.jpg" alt="ICT-medewerker aan een helpdeskwerkplek" loading="lazy" />
+                  <figcaption class="sr-only">ICT-helpdesk voor technische ondersteuning. Foto door Selcuk Sarikoz via Unsplash.</figcaption>
+                </figure>
+                <small class="text-[9px] text-slate-600"
+                  >PROJECT 03 · STAGE / ICT-SUPPORT</small
+                >
+                <h2 class="my-2.5 text-xl font-medium">First- en second-line support</h2>
+                <p class="mb-5 text-sm leading-relaxed text-slate-600">
+                  Tijdens mijn stage hielp ik aan de ICT-helpdesk gebruikers
+                  met hardware-, software- en accountproblemen en escaleerde ik
+                  complexere incidenten gericht.
+                </p>
+                <a
+                  class="block w-full border border-slate-800 px-4 py-3 text-center text-sm hover:bg-brand-50"
+                  href="./project-helpdesk.html"
+                  >Meer informatie →</a
+                >
+              </article>
+              <article class="border border-slate-800 p-3 sm:p-4">
+                <figure
+                  class="relative mb-5 grid aspect-[16/10] place-items-center overflow-hidden border border-slate-800 bg-slate-100"
+                >
+                  <img class="absolute inset-0 h-full w-full object-cover" src="./images/projects/portfolio-development.jpg" alt="Laptop met broncode voor een website" loading="lazy" />
+                  <figcaption class="sr-only">Ontwikkeling van een portfoliosite. Foto door Christopher Gower via Unsplash.</figcaption>
+                </figure>
+                <small class="text-[9px] text-slate-600"
+                  >PROJECT 04 · WEBONTWIKKELING</small
+                >
+                <h2 class="my-2.5 text-xl font-medium">Opbouw portfoliosite</h2>
+                <p class="mb-5 text-sm leading-relaxed text-slate-600">
+                  Ik ontwierp en bouwde deze responsieve portfoliosite met
+                  semantische HTML en Tailwind CSS om mijn projecten helder en
+                  toegankelijk te presenteren.
+                </p>
+                <a
+                  class="block w-full border border-slate-800 px-4 py-3 text-center text-sm hover:bg-brand-50"
+                  href="./project-portfolio.html"
+                  >Meer informatie →</a
+                >
+              </article>
+              <article class="border border-slate-800 p-3 sm:p-4">
+                <figure
+                  class="relative mb-5 grid aspect-[16/10] place-items-center overflow-hidden border border-slate-800 bg-slate-100"
+                >
+                  <img class="absolute inset-0 h-full w-full object-cover" src="./images/projects/active-directory-card.jpg" alt="Serverkasten in een datacenter" loading="lazy" />
+                  <figcaption class="sr-only">Serverinfrastructuur voor een virtuele Windows-omgeving. Foto door Imgix via Unsplash.</figcaption>
+                </figure>
+                <small class="text-[9px] text-slate-600"
+                  >PROJECT 05 · SERVERBEHEER</small
+                >
+                <h2 class="my-2.5 text-xl font-medium">
+                  Windows AD-omgeving in VMware
+                </h2>
+                <p class="mb-5 text-sm leading-relaxed text-slate-600">
+                  Voor de lessen serverbeheer bouwde ik in VMware een virtuele
+                  Windows-domeinomgeving om Active Directory, gebruikers,
+                  groepen en centraal beheer te oefenen.
+                </p>
+                <a
+                  class="block w-full border border-slate-800 px-4 py-3 text-center text-sm hover:bg-brand-50"
+                  href="./project-active-directory.html"
+                  >Meer informatie →</a
+                >
+              </article>
+              <article class="border border-slate-800 p-3 sm:p-4">
+                <figure
+                  class="relative mb-5 grid aspect-[16/10] place-items-center overflow-hidden border border-slate-800 bg-slate-100"
+                >
+                  <img class="absolute inset-0 h-full w-full object-cover" src="./images/projects/business-network-card.jpg" alt="Netwerkapparatuur met aangesloten ethernetkabels" loading="lazy" />
+                  <figcaption class="sr-only">Netwerkapparatuur voor een fictief bedrijfsnetwerk. Foto door Kvistholt Photography via Unsplash.</figcaption>
+                </figure>
+                <small class="text-[9px] text-slate-600"
+                  >PROJECT 06 · DATACOM EN NETWERKEN</small
+                >
+                <h2 class="my-2.5 text-xl font-medium">
+                  Netwerk voor een fictief bedrijf
+                </h2>
+                <p class="mb-5 text-sm leading-relaxed text-slate-600">
+                  In Cisco Packet Tracer ontwierp ik een bedrijfsnetwerk volgens
+                  opgegeven specificaties en selecteerde ik zelf geschikte
+                  hardware binnen de vereisten.
+                </p>
+                <a
+                  class="block w-full border border-slate-800 px-4 py-3 text-center text-sm hover:bg-brand-50"
+                  href="./project-bedrijfsnetwerk.html"
+                  >Meer informatie →</a
+                >
+              </article>
+            </section>
+          </section>
+        </main>
+
+        <aside
+          class="border-t border-slate-800 bg-slate-100 p-6 md:grid md:grid-cols-2 md:gap-x-12 lg:block lg:border-t-0"
+        >
+          <p
+            class="mb-6 text-[10px] tracking-widest text-slate-600 md:col-span-2 lg:col-span-1"
+          >
+            FILTERS / EXTRA
+          </p>
+          <section aria-labelledby="categorieen">
+            <h2 id="categorieen" class="mb-5 text-lg font-medium">
+              Categorieën
+            </h2>
+            <ul class="m-0 list-none p-0 text-sm">
+              <li class="border-b border-slate-300 py-3">
+                Alle projecten (6)
+              </li>
+              <li class="border-b border-slate-300 py-3">
+                Stage en infrastructuur (2)
+              </li>
+              <li class="border-b border-slate-300 py-3">
+                Monitoring (1)
+              </li>
+              <li class="border-b border-slate-300 py-3">
+                Development en systemen (2)
+              </li>
+              <li class="border-b border-slate-300 py-3">
+                Netwerkontwerp (1)
+              </li>
+            </ul>
+          </section>
+        </aside>
+      </section>
+
+      <footer
+        class="flex flex-col items-start gap-3 border-t border-slate-800 px-6 py-5 text-xs text-slate-600 sm:min-h-[72px] sm:flex-row sm:items-center sm:justify-between"
+      >
+        <p>Jurre Claessens</p>
+        <p>jurreclaessens@studenten.ap.be</p>
+        <p>© 2026</p>
+      </footer>
+    </section>
+  </body>
+</html>

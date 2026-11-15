@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="nl-BE">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Projectcase over een gevirtualiseerd Uptime Kuma-dashboard voor servermonitoring" />
+    <title>Dashboard voor serveruptime | Jurre Claessens</title>
+     <link rel="stylesheet" href="./CSS/input.css" />
+     <link rel="stylesheet" href="./CSS/tailwind.css" />
+  </head>
+  <body class="m-0 bg-slate-950 font-sans text-slate-900">
+    <section aria-label="Projectpagina" class="mx-2.5 my-2.5 min-h-[calc(100vh-20px)] border border-slate-800 bg-white sm:mx-4 sm:my-4 lg:mx-auto lg:my-5 lg:max-w-7xl">
+      <header class="flex flex-wrap items-center gap-4 border-b border-slate-800 p-3.5 sm:gap-10 sm:px-6">
+        <a class="h-12 w-12 overflow-hidden rounded-full border border-slate-800" href="./index.html" aria-label="Naar de homepagina">
+          <img class="h-full w-full object-cover" src="./images/jurre-claessens-logo.jpg" alt="Logo van Jurre Claessens" />
+        </a>
+        <nav aria-label="Hoofdnavigatie" class="order-2 grid w-full grid-cols-2 border border-slate-800 sm:order-none sm:ml-auto sm:flex sm:w-auto sm:border-0">
+          <a class="border-b border-r border-slate-300 px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm" href="./index.html">Home</a><a class="border-b border-slate-300 px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm" href="./portfolio.html">Portfolio</a><a class="border-r border-slate-300 bg-brand-600 text-white px-2 py-2.5 text-center text-xs sm:border sm:border-slate-800 sm:px-3.5 sm:text-sm" href="./project.html">Project</a><a class="px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm" href="./contact.html">Contact</a>
+        </nav>
+      </header>
+
+      <section aria-label="Hoofdinhoud" class="grid lg:grid-cols-[minmax(0,1fr)_260px]">
+        <main class="min-w-0 lg:border-r lg:border-slate-800">
+          <section class="grid min-h-[280px] items-start gap-8 border-b border-slate-800 px-5 py-12 sm:px-8 md:grid-cols-[minmax(0,1fr)_auto] md:px-10 md:py-14 lg:px-12 lg:py-16">
+            <header><p class="mb-6 text-[10px] tracking-widest text-slate-600">PROJECT 02 / MONITORING</p><h1 class="mb-3.5 text-4xl font-medium sm:text-5xl lg:text-7xl">Dashboard voor serveruptime</h1><p class="max-w-2xl leading-relaxed text-slate-600">Een centraal Uptime Kuma-dashboard voor het bewaken van print-, intranet-, web- en back-upservers in een virtuele testomgeving.</p></header>
+            <a class="w-full border border-slate-800 px-4 py-3 text-center text-sm hover:bg-brand-50 md:w-auto md:justify-self-end" href="./portfolio.html">← Terug naar portfolio</a>
+          </section>
+
+          <section class="px-5 py-12 sm:px-8 md:px-10 md:py-14 lg:px-12 lg:py-16">
+            <figure class="relative grid aspect-[16/7] place-items-center overflow-hidden border border-slate-800 bg-slate-100"><img class="absolute inset-0 h-full w-full object-cover" src="./images/projects/uptime-hero.jpg" alt="Scherm met een actief monitoringdashboard" /><figcaption class="sr-only">Monitoring van systeemstatussen. Foto door Stephen Dawson via Unsplash.</figcaption></figure>
+            <section aria-labelledby="probleem-en-doel" class="grid gap-4 border-b border-slate-800 py-12 md:grid-cols-[1fr_1.5fr] md:gap-16 md:py-16"><header><p class="mb-6 text-[10px] tracking-widest text-slate-600">DE OPDRACHT</p><h2 id="probleem-en-doel" class="mb-5 text-2xl font-medium sm:text-3xl">Probleem en doel</h2></header><p class="max-w-2xl leading-relaxed text-slate-600">Tijdens mijn stage zag ik hoe een uptime- en monitoringdashboard snel duidelijk maakte welke diensten beschikbaar waren. Dat inspireerde mij om voor een virtuele dummyomgeving zelf een vergelijkbare oplossing te bouwen. Het doel was om verschillende servers vanuit één overzicht te controleren en storingen sneller zichtbaar te maken.</p></section>
+            <section aria-label="Projectfasen" class="grid gap-4 border-b border-slate-800 py-12 md:grid-cols-3 md:py-16">
+              <article class="min-h-40 border border-slate-800 p-5"><small class="text-slate-600">01</small><h2 class="mb-5 mt-8 text-xl font-medium">Analyse</h2><p class="text-sm leading-relaxed text-slate-600">Ik bepaalde welke virtuele diensten bewaakt moesten worden en welke informatie in één oogopslag zichtbaar moest zijn.</p></article>
+              <article class="min-h-40 border border-slate-800 p-5"><small class="text-slate-600">02</small><h2 class="mb-5 mt-8 text-xl font-medium">Configuratie</h2><p class="text-sm leading-relaxed text-slate-600">Ik installeerde Uptime Kuma, voegde de print-, intranet-, web- en back-upservers toe en structureerde het dashboard.</p></article>
+              <article class="min-h-40 border border-slate-800 p-5"><small class="text-slate-600">03</small><h2 class="mb-5 mt-8 text-xl font-medium">Virtualisatie</h2><p class="text-sm leading-relaxed text-slate-600">Ik bracht de oplossing onder in een eigen virtuele omgeving en testte de monitoring bij herstarts en onderbroken verbindingen.</p></article>
+            </section>
+            <section aria-labelledby="eindresultaat" class="grid items-center gap-8 pt-12 md:grid-cols-2 md:gap-16 md:pt-16">
+              <figure class="relative grid aspect-[16/10] place-items-center overflow-hidden border border-slate-800 bg-slate-100"><img class="absolute inset-0 h-full w-full object-cover" src="./images/projects/uptime-dashboard.jpg" alt="Laptop met grafieken van een monitoringdashboard" loading="lazy" /><figcaption class="sr-only">Overzicht van monitoringgegevens. Foto door Luke Chesser via Unsplash.</figcaption></figure>
+              <section><p class="mb-6 text-[10px] tracking-widest text-slate-600">EINDRESULTAAT</p><h2 id="eindresultaat" class="mb-5 text-2xl font-medium sm:text-3xl">Wat heeft het project opgeleverd?</h2><p class="max-w-2xl leading-relaxed text-slate-600">Het eindresultaat is een overzichtelijk dashboard waarop de status van alle gesimuleerde servers centraal te volgen is. De gevirtualiseerde opstelling kan afzonderlijk worden beheerd en opnieuw worden gebruikt. Dit project gaf mij meer inzicht in beschikbaarheidscontrole, dienstmonitoring en het beheer van virtuele systemen.</p></section>
+            </section>
+          </section>
+        </main>
+
+        <aside class="border-t border-slate-800 bg-slate-100 p-6 md:grid md:grid-cols-2 md:gap-x-12 lg:block lg:border-t-0">
+          <p class="mb-6 text-[10px] tracking-widest text-slate-600 md:col-span-2 lg:col-span-1">PROJECTGEGEVENS</p>
+          <dl class="mb-8"><dt class="pt-3 text-[10px] uppercase text-slate-600">Rol</dt><dd class="m-0 border-b border-slate-300 pb-3 text-sm">Ontwerper en beheerder</dd><dt class="pt-3 text-[10px] uppercase text-slate-600">Context</dt><dd class="m-0 border-b border-slate-300 pb-3 text-sm">Eigen uitwerking na stage</dd><dt class="pt-3 text-[10px] uppercase text-slate-600">Tools</dt><dd class="m-0 border-b border-slate-300 pb-3 text-sm">Uptime Kuma, VMware, virtuele servers</dd><dt class="pt-3 text-[10px] uppercase text-slate-600">Type</dt><dd class="m-0 border-b border-slate-300 pb-3 text-sm">Monitoring en virtualisatie</dd></dl>
+          <a class="block h-fit w-full border border-brand-700 bg-brand-600 px-4 py-3 text-center text-sm text-white hover:bg-brand-700" href="./contact.html">Vraag over dit project</a>
+        </aside>
+      </section>
+
+      <footer class="flex flex-col items-start gap-3 border-t border-slate-800 px-6 py-5 text-xs text-slate-600 sm:min-h-[72px] sm:flex-row sm:items-center sm:justify-between"><p>Jurre Claessens</p><p>jurreclaessens@studenten.ap.be</p><p>© 2026</p></footer>
+    </section>
+  </body>
+</html>
