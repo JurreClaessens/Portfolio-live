@@ -7,6 +7,7 @@
     <title>Contact | Jurre Claessens</title>
     <link rel="stylesheet" href="./CSS/input.css" />
     <link rel="stylesheet" href="./CSS/tailwind.css" />
+    <script src="./js/contact.js" defer></script>
   </head>
   <body class="m-0 bg-slate-950 font-sans text-slate-900">
     <section aria-label="Contactpagina" class="mx-2.5 my-2.5 min-h-[calc(100vh-20px)] border border-slate-800 bg-white sm:mx-4 sm:my-4 lg:mx-auto lg:my-5 lg:max-w-7xl">
@@ -25,26 +26,27 @@
             <p class="mb-6 text-[10px] tracking-widest text-slate-600">CONTACT</p><h1 class="mb-3.5 text-4xl font-medium sm:text-5xl lg:text-7xl">Neem contact op</h1><p class="max-w-2xl text-lg leading-relaxed text-slate-600">Wil je meer weten over mijn projecten, een mogelijke stage bespreken of gewoon kennismaken? Laat een bericht achter of neem rechtstreeks contact met me op.</p>
           </section>
           <section class="px-5 py-12 sm:px-8 md:px-10 md:py-14 lg:px-12 lg:py-16">
-            <form class="max-w-3xl">
+            <form id="contact-form" class="max-w-3xl">
               <fieldset class="m-0 grid gap-5 border-0 p-0 sm:grid-cols-2">
-                <label class="mb-5 flex flex-col gap-2 text-sm">Naam<input class="w-full rounded-none border border-slate-800 bg-white p-3" name="name" placeholder="Je naam" type="text" /></label>
-                <label class="mb-5 flex flex-col gap-2 text-sm">E-mail<input class="w-full rounded-none border border-slate-800 bg-white p-3" name="email" placeholder="naam@voorbeeld.nl" type="email" /></label>
+                <label class="mb-5 flex flex-col gap-2 text-sm">Naam<input class="w-full rounded-none border border-slate-800 bg-white p-3" name="name" required placeholder="Je naam" type="text" /></label>
+                <label class="mb-5 flex flex-col gap-2 text-sm">E-mail<input class="w-full rounded-none border border-slate-800 bg-white p-3" name="email" required placeholder="naam@voorbeeld.nl" type="email" /></label>
               </fieldset>
-              <label class="mb-5 flex flex-col gap-2 text-sm">Onderwerp<input class="w-full rounded-none border border-slate-800 bg-white p-3" name="subject" placeholder="Onderwerp van je bericht" type="text" /></label>
-              <label class="mb-5 flex flex-col gap-2 text-sm">Bericht<textarea class="w-full resize-y rounded-none border border-slate-800 bg-white p-3" name="message" placeholder="Schrijf hier je bericht" rows="8"></textarea></label>
+              <label class="mb-5 flex flex-col gap-2 text-sm">Onderwerp<input class="w-full rounded-none border border-slate-800 bg-white p-3" name="subject" required placeholder="Onderwerp van je bericht" type="text" /></label>
+              <label class="mb-5 flex flex-col gap-2 text-sm">Bericht<textarea class="w-full resize-y rounded-none border border-slate-800 bg-white p-3" name="message" required placeholder="Schrijf hier je bericht" rows="8"></textarea></label>
               <button class="w-full cursor-pointer border border-brand-700 bg-brand-600 px-4 py-3 text-center text-sm text-white hover:bg-brand-700 sm:w-auto" type="submit">Verstuur bericht</button>
+              <p id="contact-status" class="mt-4 text-sm text-slate-600" role="status" aria-live="polite"></p>
             </form>
           </section>
         </main>
 
         <aside class="border-t border-slate-800 bg-slate-100 p-6 md:grid md:grid-cols-2 md:gap-x-12 lg:block lg:border-t-0">
           <p class="mb-6 text-[10px] tracking-widest text-slate-600 md:col-span-2 lg:col-span-1">CONTACTGEGEVENS</p>
-          <section aria-labelledby="direct-bereiken"><h2 id="direct-bereiken" class="mb-5 text-lg font-medium">Direct bereiken</h2><ul class="mb-10 list-none p-0"><li class="flex flex-col gap-1 border-b border-slate-300 py-3 text-sm"><small class="text-[10px] uppercase text-slate-600">E-mail</small><a href="mailto:jurreclaessens@studenten.ap.be">jurreclaessens@studenten.ap.be</a></li><li class="flex flex-col gap-1 border-b border-slate-300 py-3 text-sm"><small class="text-[10px] uppercase text-slate-600">Telefoon</small><span>0492503075</span></li><li class="flex flex-col gap-1 border-b border-slate-300 py-3 text-sm"><small class="text-[10px] uppercase text-slate-600">Locatie</small><span>Zoersel, België</span></li></ul></section>
-          <section aria-labelledby="sociale-media"><h2 id="sociale-media" class="mb-5 text-lg font-medium">Sociale media</h2><ul class="list-none p-0 text-sm"><li class="border-b border-slate-300 py-3"><a class="underline" href="#">LinkedIn</a></li><li class="border-b border-slate-300 py-3"><a class="underline" href="#">GitHub</a></li></ul></section>
+          <section aria-labelledby="direct-bereiken"><h2 id="direct-bereiken" class="mb-5 text-lg font-medium">Direct bereiken</h2><ul class="mb-10 list-none p-0"><li class="flex flex-col gap-1 border-b border-slate-300 py-3 text-sm"><small class="text-[10px] uppercase text-slate-600">E-mail</small><a href="mailto:jurre.claessens@student.ap.be">jurre.claessens@student.ap.be</a></li><li class="flex flex-col gap-1 border-b border-slate-300 py-3 text-sm"><small class="text-[10px] uppercase text-slate-600">Telefoon</small><a href="tel:+32492503075">+32492503075</a></li><li class="flex flex-col gap-1 border-b border-slate-300 py-3 text-sm"><small class="text-[10px] uppercase text-slate-600">Locatie</small><span>Zoersel, België</span></li></ul></section>
+          <section aria-labelledby="sociale-media"><h2 id="sociale-media" class="mb-5 text-lg font-medium">Sociale media</h2><ul class="list-none p-0 text-sm"><li class="border-b border-slate-300 py-3"><a class="underline" href="#">LinkedIn</a></li><li class="border-b border-slate-300 py-3"><a class="underline" href="https://github.com/JurreClaessens" target="_blank" rel="noopener">GitHub</a></li></ul></section>
         </aside>
       </section>
 
-      <footer class="flex flex-col items-start gap-3 border-t border-slate-800 px-6 py-5 text-xs text-slate-600 sm:min-h-[72px] sm:flex-row sm:items-center sm:justify-between"><p>Jurre Claessens</p><p>jurreclaessens@studenten.ap.be</p><p>© 2026</p></footer>
+      <footer class="flex flex-col items-start gap-3 border-t border-slate-800 px-6 py-5 text-xs text-slate-600 sm:min-h-[72px] sm:flex-row sm:items-center sm:justify-between"><p>Jurre Claessens</p><p>jurre.claessens@student.ap.be</p><p>© 2026</p></footer>
     </section>
   </body>
 </html>
