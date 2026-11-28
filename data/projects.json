@@ -1,0 +1,88 @@
+{
+  "categories": [
+    { "id": "stage-infrastructuur", "label": "Stage en infrastructuur" },
+    { "id": "monitoring", "label": "Monitoring" },
+    { "id": "development-systemen", "label": "Development en systemen" },
+    { "id": "netwerkontwerp", "label": "Netwerkontwerp" }
+  ],
+  "projects": [
+    {
+      "number": "01",
+      "label": "STAGE / INFRASTRUCTUUR",
+      "category": "stage-infrastructuur",
+      "title": "Netwerk- en alarmeringsupgrade",
+      "summary": "Tijdens mijn stage in een woonzorgcentrum bracht ik de patchingen voor een nieuw alarmeringssysteem in kaart, voerde ik ze uit en testte ik het systeem grondig.",
+      "image": {
+        "src": "./images/projects/network-alarm-card.jpg",
+        "alt": "Blauwe netwerkkabels in een patchkast",
+        "caption": "Netwerkbekabeling voor een infrastructuurupgrade. Foto door Jordan Harrison via Unsplash."
+      },
+      "url": "./project.html"
+    },
+    {
+      "number": "02",
+      "label": "MONITORING",
+      "category": "monitoring",
+      "title": "Dashboard voor serveruptime",
+      "summary": "Geïnspireerd door een dashboard op mijn stage bouwde ik met Uptime Kuma een monitoringomgeving voor print-, intranet-, web- en back-upservers.",
+      "image": {
+        "src": "./images/projects/uptime-dashboard.jpg",
+        "alt": "Monitoringdashboard met grafieken op een laptopscherm",
+        "caption": "Dashboard voor servermonitoring. Foto door Luke Chesser via Unsplash."
+      },
+      "url": "./project-uptime.html"
+    },
+    {
+      "number": "03",
+      "label": "STAGE / ICT-SUPPORT",
+      "category": "stage-infrastructuur",
+      "title": "First- en second-line support",
+      "summary": "Tijdens mijn stage hielp ik aan de ICT-helpdesk gebruikers met hardware-, software- en accountproblemen en escaleerde ik complexere incidenten gericht.",
+      "image": {
+        "src": "./images/projects/helpdesk-card.jpg",
+        "alt": "ICT-medewerker aan een helpdeskwerkplek",
+        "caption": "ICT-helpdesk voor technische ondersteuning. Foto door Selcuk Sarikoz via Unsplash."
+      },
+      "url": "./project-helpdesk.html"
+    },
+    {
+      "number": "04",
+      "label": "WEBONTWIKKELING",
+      "category": "development-systemen",
+      "title": "Opbouw portfoliosite",
+      "summary": "Ik ontwierp en bouwde deze responsieve portfoliosite met semantische HTML en Tailwind CSS om mijn projecten helder en toegankelijk te presenteren.",
+      "image": {
+        "src": "./images/projects/portfolio-development.jpg",
+        "alt": "Laptop met broncode voor een website",
+        "caption": "Ontwikkeling van een portfoliosite. Foto door Christopher Gower via Unsplash."
+      },
+      "url": "./project-portfolio.html"
+    },
+    {
+      "number": "05",
+      "label": "SERVERBEHEER",
+      "category": "development-systemen",
+      "title": "Windows AD-omgeving in VMware",
+      "summary": "Voor de lessen serverbeheer bouwde ik in VMware een virtuele Windows-domeinomgeving om Active Directory, gebruikers, groepen en centraal beheer te oefenen.",
+      "image": {
+        "src": "./images/projects/active-directory-card.jpg",
+        "alt": "Serverkasten in een datacenter",
+        "caption": "Serverinfrastructuur voor een virtuele Windows-omgeving. Foto door Imgix via Unsplash."
+      },
+      "url": "./project-active-directory.html"
+    },
+    {
+      "number": "06",
+      "label": "DATACOM EN NETWERKEN",
+      "category": "netwerkontwerp",
+      "title": "Netwerk voor een fictief bedrijf",
+      "summary": "In Cisco Packet Tracer ontwierp ik een bedrijfsnetwerk volgens opgegeven specificaties en selecteerde ik zelf geschikte hardware binnen de vereisten.",
+      "image": {
+        "src": "./images/projects/business-network-card.jpg",
+        "alt": "Netwerkapparatuur met aangesloten ethernetkabels",
+        "caption": "Netwerkapparatuur voor een fictief bedrijfsnetwerk. Foto door Kvistholt Photography via Unsplash."
+      },
+      "url": "./project-bedrijfsnetwerk.html"
+    }
+  ]
+}
