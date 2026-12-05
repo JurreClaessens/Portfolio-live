@@ -1,9 +1,21 @@
 {
   "categories": [
-    { "id": "stage-infrastructuur", "label": "Stage en infrastructuur" },
-    { "id": "monitoring", "label": "Monitoring" },
-    { "id": "development-systemen", "label": "Development en systemen" },
-    { "id": "netwerkontwerp", "label": "Netwerkontwerp" }
+    {
+      "id": "stage-infrastructuur",
+      "label": "Stage en infrastructuur"
+    },
+    {
+      "id": "monitoring",
+      "label": "Monitoring"
+    },
+    {
+      "id": "development-systemen",
+      "label": "Development en systemen"
+    },
+    {
+      "id": "netwerkontwerp",
+      "label": "Netwerkontwerp"
+    }
   ],
   "projects": [
     {
@@ -13,7 +25,9 @@
       "title": "Netwerk- en alarmeringsupgrade",
       "summary": "Tijdens mijn stage in een woonzorgcentrum bracht ik de patchingen voor een nieuw alarmeringssysteem in kaart, voerde ik ze uit en testte ik het systeem grondig.",
       "image": {
-        "src": "./images/projects/network-alarm-card.jpg",
+        "src": "./images/projects/network-alarm-card.webp",
+        "width": 800,
+        "height": 533,
         "alt": "Blauwe netwerkkabels in een patchkast",
         "caption": "Netwerkbekabeling voor een infrastructuurupgrade. Foto door Jordan Harrison via Unsplash."
       },
@@ -26,7 +40,9 @@
       "title": "Dashboard voor serveruptime",
       "summary": "Geïnspireerd door een dashboard op mijn stage bouwde ik met Uptime Kuma een monitoringomgeving voor print-, intranet-, web- en back-upservers.",
       "image": {
-        "src": "./images/projects/uptime-dashboard.jpg",
+        "src": "./images/projects/uptime-dashboard.webp",
+        "width": 800,
+        "height": 533,
         "alt": "Monitoringdashboard met grafieken op een laptopscherm",
         "caption": "Dashboard voor servermonitoring. Foto door Luke Chesser via Unsplash."
       },
@@ -39,7 +55,9 @@
       "title": "First- en second-line support",
       "summary": "Tijdens mijn stage hielp ik aan de ICT-helpdesk gebruikers met hardware-, software- en accountproblemen en escaleerde ik complexere incidenten gericht.",
       "image": {
-        "src": "./images/projects/helpdesk-card.jpg",
+        "src": "./images/projects/helpdesk-card.webp",
+        "width": 800,
+        "height": 533,
         "alt": "ICT-medewerker aan een helpdeskwerkplek",
         "caption": "ICT-helpdesk voor technische ondersteuning. Foto door Selcuk Sarikoz via Unsplash."
       },
@@ -52,7 +70,9 @@
       "title": "Opbouw portfoliosite",
       "summary": "Ik ontwierp en bouwde deze responsieve portfoliosite met semantische HTML en Tailwind CSS om mijn projecten helder en toegankelijk te presenteren.",
       "image": {
-        "src": "./images/projects/portfolio-development.jpg",
+        "src": "./images/projects/portfolio-development.webp",
+        "width": 800,
+        "height": 533,
         "alt": "Laptop met broncode voor een website",
         "caption": "Ontwikkeling van een portfoliosite. Foto door Christopher Gower via Unsplash."
       },
@@ -65,7 +85,9 @@
       "title": "Windows AD-omgeving in VMware",
       "summary": "Voor de lessen serverbeheer bouwde ik in VMware een virtuele Windows-domeinomgeving om Active Directory, gebruikers, groepen en centraal beheer te oefenen.",
       "image": {
-        "src": "./images/projects/active-directory-card.jpg",
+        "src": "./images/projects/active-directory-card.webp",
+        "width": 800,
+        "height": 477,
         "alt": "Serverkasten in een datacenter",
         "caption": "Serverinfrastructuur voor een virtuele Windows-omgeving. Foto door Imgix via Unsplash."
       },
@@ -78,7 +100,9 @@
       "title": "Netwerk voor een fictief bedrijf",
       "summary": "In Cisco Packet Tracer ontwierp ik een bedrijfsnetwerk volgens opgegeven specificaties en selecteerde ik zelf geschikte hardware binnen de vereisten.",
       "image": {
-        "src": "./images/projects/business-network-card.jpg",
+        "src": "./images/projects/business-network-card.webp",
+        "width": 800,
+        "height": 534,
         "alt": "Netwerkapparatuur met aangesloten ethernetkabels",
         "caption": "Netwerkapparatuur voor een fictief bedrijfsnetwerk. Foto door Kvistholt Photography via Unsplash."
       },

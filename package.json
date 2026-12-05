@@ -1,4 +1,8 @@
 {
+  "scripts": {
+    "build": "tailwindcss -i ./CSS/input.css -o ./CSS/tailwind.css --minify",
+    "watch": "tailwindcss -i ./CSS/input.css -o ./CSS/tailwind.css --watch"
+  },
   "dependencies": {
     "@tailwindcss/cli": "^4.3.5",
     "tailwindcss": "^4.3.5"

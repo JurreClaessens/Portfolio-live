@@ -5,50 +5,55 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Projectcase over een virtuele Windows Active Directory-omgeving in VMware" />
     <title>Windows AD-omgeving in VMware | Jurre Claessens</title>
-    <link rel="stylesheet" href="./CSS/input.css" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="./favicon.ico" sizes="32x32" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <link rel="stylesheet" href="./CSS/tailwind.css" />
+    <script src="./js/dark-mode.js"></script>
+    <script src="./js/script.js" defer></script>
   </head>
-  <body class="m-0 bg-slate-950 font-sans text-slate-900">
-    <section aria-label="Projectpagina" class="mx-2.5 my-2.5 min-h-[calc(100vh-20px)] border border-slate-800 bg-white sm:mx-4 sm:my-4 lg:mx-auto lg:my-5 lg:max-w-7xl">
-      <header class="flex flex-wrap items-center gap-4 border-b border-slate-800 p-3.5 sm:gap-10 sm:px-6">
-        <a class="h-12 w-12 overflow-hidden rounded-full border border-slate-800" href="./index.html" aria-label="Naar de homepagina">
-          <img class="h-full w-full object-cover" src="./images/jurre-claessens-logo.jpg" alt="Logo van Jurre Claessens" />
+  <body class="m-0 bg-slate-950 font-sans text-slate-900 dark:text-slate-100">
+    <section aria-label="Projectpagina" class="mx-2.5 my-2.5 min-h-[calc(100vh-20px)] border border-slate-800 dark:border-slate-600 bg-white dark:bg-slate-900 sm:mx-4 sm:my-4 lg:mx-auto lg:my-5 lg:max-w-7xl">
+      <header class="flex flex-wrap items-center gap-4 border-b border-slate-800 dark:border-slate-600 p-3.5 sm:gap-10 sm:px-6">
+        <a class="h-12 w-12 overflow-hidden rounded-full border border-slate-800 dark:border-slate-600" href="./index.html" aria-label="Naar de homepagina">
+          <img width="256" height="256" class="h-full w-full object-cover" src="./images/jurre-claessens-logo.webp" alt="Logo van Jurre Claessens" />
         </a>
-        <nav aria-label="Hoofdnavigatie" class="order-2 grid w-full grid-cols-2 border border-slate-800 sm:order-none sm:ml-auto sm:flex sm:w-auto sm:border-0">
-          <a class="border-b border-r border-slate-300 px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm" href="./index.html">Home</a><a class="border-b border-slate-300 px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm" href="./portfolio.html">Portfolio</a><a class="border-r border-slate-300 bg-brand-600 text-white px-2 py-2.5 text-center text-xs sm:border sm:border-slate-800 sm:px-3.5 sm:text-sm" href="./project.html">Project</a><a class="px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm" href="./contact.html">Contact</a>
+        <nav aria-label="Hoofdnavigatie" class="order-2 grid w-full grid-cols-2 border border-slate-800 dark:border-slate-600 sm:order-none sm:ml-auto sm:flex sm:w-auto sm:border-0">
+          <a class="border-b border-r border-slate-300 dark:border-slate-700 px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm" href="./index.html">Home</a><a class="border-b border-slate-300 dark:border-slate-700 px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm" href="./portfolio.html">Portfolio</a><a class="border-r border-slate-300 dark:border-slate-700 bg-brand-600 text-white px-2 py-2.5 text-center text-xs sm:border sm:border-slate-800 sm:dark:border-slate-600 sm:px-3.5 sm:text-sm" href="./project.html">Project</a><a class="px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm" href="./contact.html">Contact</a>
         </nav>
+        <button id="theme-toggle" type="button" aria-pressed="false" class="ml-auto cursor-pointer border border-slate-800 dark:border-slate-600 px-3 py-2 text-xs sm:ml-0 sm:text-sm"><span id="theme-toggle-label">Donkere modus</span></button>
       </header>
 
       <section aria-label="Hoofdinhoud" class="grid lg:grid-cols-[minmax(0,1fr)_260px]">
-        <main class="min-w-0 lg:border-r lg:border-slate-800">
-          <section class="grid min-h-[280px] items-start gap-8 border-b border-slate-800 px-5 py-12 sm:px-8 md:grid-cols-[minmax(0,1fr)_auto] md:px-10 md:py-14 lg:px-12 lg:py-16">
-            <header><p class="mb-6 text-[10px] tracking-widest text-slate-600">PROJECT 05 / SERVERBEHEER</p><h1 class="mb-3.5 text-4xl font-medium sm:text-5xl lg:text-7xl">Windows AD-omgeving in VMware</h1><p class="max-w-2xl leading-relaxed text-slate-600">Een virtuele Windows-domeinomgeving om Active Directory en centraal gebruikersbeheer praktisch te oefenen.</p></header>
-            <a class="w-full border border-slate-800 px-4 py-3 text-center text-sm hover:bg-brand-50 md:w-auto md:justify-self-end" href="./portfolio.html">← Terug naar portfolio</a>
+        <main class="min-w-0 lg:border-r lg:border-slate-800 lg:dark:border-slate-600">
+          <section class="grid min-h-[280px] items-start gap-8 border-b border-slate-800 dark:border-slate-600 px-5 py-12 sm:px-8 md:grid-cols-[minmax(0,1fr)_auto] md:px-10 md:py-14 lg:px-12 lg:py-16">
+            <header><p class="mb-6 text-[10px] tracking-widest text-slate-600 dark:text-slate-300">PROJECT 05 / SERVERBEHEER</p><h1 class="mb-3.5 text-4xl font-medium sm:text-5xl lg:text-7xl">Windows AD-omgeving in VMware</h1><p class="max-w-2xl leading-relaxed text-slate-600 dark:text-slate-300">Een virtuele Windows-domeinomgeving om Active Directory en centraal gebruikersbeheer praktisch te oefenen.</p></header>
+            <a class="w-full border border-slate-800 dark:border-slate-600 px-4 py-3 text-center text-sm hover:bg-brand-50 dark:hover:bg-slate-800 md:w-auto md:justify-self-end" href="./portfolio.html">← Terug naar portfolio</a>
           </section>
 
           <section class="px-5 py-12 sm:px-8 md:px-10 md:py-14 lg:px-12 lg:py-16">
-            <figure class="relative grid aspect-[16/7] place-items-center overflow-hidden border border-slate-800 bg-slate-100"><img class="absolute inset-0 h-full w-full object-cover" src="./images/projects/active-directory-hero.jpg" alt="Serverrack met actieve statuslampjes" /><figcaption class="sr-only">Serverinfrastructuur voor een virtuele omgeving. Foto door Domaintechnik via Unsplash.</figcaption></figure>
-            <section aria-labelledby="probleem-en-doel" class="grid gap-4 border-b border-slate-800 py-12 md:grid-cols-[1fr_1.5fr] md:gap-16 md:py-16"><header><p class="mb-6 text-[10px] tracking-widest text-slate-600">DE OPDRACHT</p><h2 id="probleem-en-doel" class="mb-5 text-2xl font-medium sm:text-3xl">Probleem en doel</h2></header><p class="max-w-2xl leading-relaxed text-slate-600">Voor de lessen serverbeheer moesten we een virtuele Windows-omgeving opbouwen in VMware. Het doel was om zonder fysieke servers een veilige oefenomgeving te creëren waarin een domeincontroller en client samenwerken en waarin we het beheer van gebruikers en groepen konden toepassen.</p></section>
-            <section aria-label="Projectfasen" class="grid gap-4 border-b border-slate-800 py-12 md:grid-cols-3 md:py-16">
-              <article class="min-h-40 border border-slate-800 p-5"><small class="text-slate-600">01</small><h2 class="mb-5 mt-8 text-xl font-medium">Voorbereiding</h2><p class="text-sm leading-relaxed text-slate-600">Ik plande de virtuele machines, netwerkverbindingen en benodigde resources voor de server- en clientomgeving.</p></article>
-              <article class="min-h-40 border border-slate-800 p-5"><small class="text-slate-600">02</small><h2 class="mb-5 mt-8 text-xl font-medium">Domeinopbouw</h2><p class="text-sm leading-relaxed text-slate-600">Ik installeerde Windows Server, richtte Active Directory in en maakte de nodige gebruikers en groepen aan.</p></article>
-              <article class="min-h-40 border border-slate-800 p-5"><small class="text-slate-600">03</small><h2 class="mb-5 mt-8 text-xl font-medium">Validatie</h2><p class="text-sm leading-relaxed text-slate-600">Ik koppelde een virtuele client aan het domein en controleerde aanmeldingen, bereikbaarheid en centraal beheer.</p></article>
+            <figure class="relative grid aspect-[16/7] place-items-center overflow-hidden border border-slate-800 dark:border-slate-600 bg-slate-100 dark:bg-slate-800"><img width="1600" height="1060" class="absolute inset-0 h-full w-full object-cover" src="./images/projects/active-directory-hero.webp" alt="Serverrack met actieve statuslampjes" /><figcaption class="sr-only">Serverinfrastructuur voor een virtuele omgeving. Foto door Domaintechnik via Unsplash.</figcaption></figure>
+            <section aria-labelledby="probleem-en-doel" class="grid gap-4 border-b border-slate-800 dark:border-slate-600 py-12 md:grid-cols-[1fr_1.5fr] md:gap-16 md:py-16"><header><p class="mb-6 text-[10px] tracking-widest text-slate-600 dark:text-slate-300">DE OPDRACHT</p><h2 id="probleem-en-doel" class="mb-5 text-2xl font-medium sm:text-3xl">Probleem en doel</h2></header><p class="max-w-2xl leading-relaxed text-slate-600 dark:text-slate-300">Voor de lessen serverbeheer moesten we een virtuele Windows-omgeving opbouwen in VMware. Het doel was om zonder fysieke servers een veilige oefenomgeving te creëren waarin een domeincontroller en client samenwerken en waarin we het beheer van gebruikers en groepen konden toepassen.</p></section>
+            <section aria-label="Projectfasen" class="grid gap-4 border-b border-slate-800 dark:border-slate-600 py-12 md:grid-cols-3 md:py-16">
+              <article class="min-h-40 border border-slate-800 dark:border-slate-600 p-5"><small class="text-slate-600 dark:text-slate-300">01</small><h2 class="mb-5 mt-8 text-xl font-medium">Voorbereiding</h2><p class="text-sm leading-relaxed text-slate-600 dark:text-slate-300">Ik plande de virtuele machines, netwerkverbindingen en benodigde resources voor de server- en clientomgeving.</p></article>
+              <article class="min-h-40 border border-slate-800 dark:border-slate-600 p-5"><small class="text-slate-600 dark:text-slate-300">02</small><h2 class="mb-5 mt-8 text-xl font-medium">Domeinopbouw</h2><p class="text-sm leading-relaxed text-slate-600 dark:text-slate-300">Ik installeerde Windows Server, richtte Active Directory in en maakte de nodige gebruikers en groepen aan.</p></article>
+              <article class="min-h-40 border border-slate-800 dark:border-slate-600 p-5"><small class="text-slate-600 dark:text-slate-300">03</small><h2 class="mb-5 mt-8 text-xl font-medium">Validatie</h2><p class="text-sm leading-relaxed text-slate-600 dark:text-slate-300">Ik koppelde een virtuele client aan het domein en controleerde aanmeldingen, bereikbaarheid en centraal beheer.</p></article>
             </section>
             <section aria-labelledby="eindresultaat" class="grid items-center gap-8 pt-12 md:grid-cols-2 md:gap-16 md:pt-16">
-              <figure class="relative grid aspect-[16/10] place-items-center overflow-hidden border border-slate-800 bg-slate-100"><img class="absolute inset-0 h-full w-full object-cover" src="./images/projects/active-directory-result.jpg" alt="Systeembeheerder aan een laptop" loading="lazy" /><figcaption class="sr-only">Beheer van een virtuele serveromgeving. Foto door Christina via Unsplash.</figcaption></figure>
-              <section><p class="mb-6 text-[10px] tracking-widest text-slate-600">EINDRESULTAAT</p><h2 id="eindresultaat" class="mb-5 text-2xl font-medium sm:text-3xl">Wat heeft het project opgeleverd?</h2><p class="max-w-2xl leading-relaxed text-slate-600">De opdracht leverde een werkende virtuele domeinomgeving op waarin een Windows-client centraal kon worden beheerd. Ik leerde hoe virtualisatie helpt om serverconfiguraties veilig te oefenen en hoe Active Directory structuur brengt in accounts, groepen en toegangsbeheer.</p></section>
+              <figure class="relative grid aspect-[16/10] place-items-center overflow-hidden border border-slate-800 dark:border-slate-600 bg-slate-100 dark:bg-slate-800"><img width="1080" height="721" class="absolute inset-0 h-full w-full object-cover" src="./images/projects/active-directory-result.webp" alt="Systeembeheerder aan een laptop" loading="lazy" /><figcaption class="sr-only">Beheer van een virtuele serveromgeving. Foto door Christina via Unsplash.</figcaption></figure>
+              <section><p class="mb-6 text-[10px] tracking-widest text-slate-600 dark:text-slate-300">EINDRESULTAAT</p><h2 id="eindresultaat" class="mb-5 text-2xl font-medium sm:text-3xl">Wat heeft het project opgeleverd?</h2><p class="max-w-2xl leading-relaxed text-slate-600 dark:text-slate-300">De opdracht leverde een werkende virtuele domeinomgeving op waarin een Windows-client centraal kon worden beheerd. Ik leerde hoe virtualisatie helpt om serverconfiguraties veilig te oefenen en hoe Active Directory structuur brengt in accounts, groepen en toegangsbeheer.</p></section>
             </section>
           </section>
         </main>
 
-        <aside class="border-t border-slate-800 bg-slate-100 p-6 md:grid md:grid-cols-2 md:gap-x-12 lg:block lg:border-t-0">
-          <p class="mb-6 text-[10px] tracking-widest text-slate-600 md:col-span-2 lg:col-span-1">PROJECTGEGEVENS</p>
-          <dl class="mb-8"><dt class="pt-3 text-[10px] uppercase text-slate-600">Rol</dt><dd class="m-0 border-b border-slate-300 pb-3 text-sm">Student en systeembeheerder</dd><dt class="pt-3 text-[10px] uppercase text-slate-600">Context</dt><dd class="m-0 border-b border-slate-300 pb-3 text-sm">Lessen serverbeheer</dd><dt class="pt-3 text-[10px] uppercase text-slate-600">Tools</dt><dd class="m-0 border-b border-slate-300 pb-3 text-sm">VMware, Windows Server, Active Directory</dd><dt class="pt-3 text-[10px] uppercase text-slate-600">Type</dt><dd class="m-0 border-b border-slate-300 pb-3 text-sm">Serverbeheer en virtualisatie</dd></dl>
+        <aside class="border-t border-slate-800 dark:border-slate-600 bg-slate-100 dark:bg-slate-800 p-6 md:grid md:grid-cols-2 md:gap-x-12 lg:block lg:border-t-0">
+          <p class="mb-6 text-[10px] tracking-widest text-slate-600 dark:text-slate-300 md:col-span-2 lg:col-span-1">PROJECTGEGEVENS</p>
+          <dl class="mb-8"><dt class="pt-3 text-[10px] uppercase text-slate-600 dark:text-slate-300">Rol</dt><dd class="m-0 border-b border-slate-300 dark:border-slate-700 pb-3 text-sm">Student en systeembeheerder</dd><dt class="pt-3 text-[10px] uppercase text-slate-600 dark:text-slate-300">Context</dt><dd class="m-0 border-b border-slate-300 dark:border-slate-700 pb-3 text-sm">Lessen serverbeheer</dd><dt class="pt-3 text-[10px] uppercase text-slate-600 dark:text-slate-300">Tools</dt><dd class="m-0 border-b border-slate-300 dark:border-slate-700 pb-3 text-sm">VMware, Windows Server, Active Directory</dd><dt class="pt-3 text-[10px] uppercase text-slate-600 dark:text-slate-300">Type</dt><dd class="m-0 border-b border-slate-300 dark:border-slate-700 pb-3 text-sm">Serverbeheer en virtualisatie</dd></dl>
           <a class="block h-fit w-full border border-brand-700 bg-brand-600 px-4 py-3 text-center text-sm text-white hover:bg-brand-700" href="./contact.html">Vraag over dit project</a>
         </aside>
       </section>
 
-      <footer class="flex flex-col items-start gap-3 border-t border-slate-800 px-6 py-5 text-xs text-slate-600 sm:min-h-[72px] sm:flex-row sm:items-center sm:justify-between"><p>Jurre Claessens</p><p>jurre.claessens@student.ap.be</p><p>© 2026</p></footer>
+      <footer class="flex flex-col items-start gap-3 border-t border-slate-800 dark:border-slate-600 px-6 py-5 text-xs text-slate-600 dark:text-slate-300 sm:min-h-[72px] sm:flex-row sm:items-center sm:justify-between"><p>&copy; <span id="current-year">2026</span> Jurre Claessens</p><p><a href="mailto:jurre.claessens@student.ap.be">jurre.claessens@student.ap.be</a></p></footer>
     </section>
   </body>
 </html>

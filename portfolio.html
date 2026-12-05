@@ -5,41 +5,45 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Stage- en schoolprojecten van Jurre Claessens rond netwerken, monitoring, support, webontwikkeling en serverbeheer" />
     <title>Portfolio | Jurre Claessens</title>
-    <link rel="stylesheet" href="./CSS/input.css" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="./favicon.ico" sizes="32x32" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <link rel="stylesheet" href="./CSS/tailwind.css" />
+    <script src="./js/dark-mode.js"></script>
+    <script src="./js/script.js" defer></script>
     <script src="./js/portfolio.js" defer></script>
   </head>
-  <body class="m-0 bg-slate-950 font-sans text-slate-900">
+  <body class="m-0 bg-slate-950 font-sans text-slate-900 dark:text-slate-100">
     <section
       aria-label="Portfoliopagina"
-      class="mx-2.5 my-2.5 min-h-[calc(100vh-20px)] border border-slate-800 bg-white sm:mx-4 sm:my-4 lg:mx-auto lg:my-5 lg:max-w-7xl"
+      class="mx-2.5 my-2.5 min-h-[calc(100vh-20px)] border border-slate-800 dark:border-slate-600 bg-white dark:bg-slate-900 sm:mx-4 sm:my-4 lg:mx-auto lg:my-5 lg:max-w-7xl"
     >
       <header
-        class="flex flex-wrap items-center gap-4 border-b border-slate-800 p-3.5 sm:gap-10 sm:px-6"
+        class="flex flex-wrap items-center gap-4 border-b border-slate-800 dark:border-slate-600 p-3.5 sm:gap-10 sm:px-6"
       >
         <a
-          class="h-12 w-12 overflow-hidden rounded-full border border-slate-800"
+          class="h-12 w-12 overflow-hidden rounded-full border border-slate-800 dark:border-slate-600"
           href="./index.html"
           aria-label="Naar de homepagina"
         >
-          <img class="h-full w-full object-cover" src="./images/jurre-claessens-logo.jpg" alt="Logo van Jurre Claessens" />
+          <img width="256" height="256" class="h-full w-full object-cover" src="./images/jurre-claessens-logo.webp" alt="Logo van Jurre Claessens" />
         </a>
         <nav
           aria-label="Hoofdnavigatie"
-          class="order-2 grid w-full grid-cols-2 border border-slate-800 sm:order-none sm:ml-auto sm:flex sm:w-auto sm:border-0"
+          class="order-2 grid w-full grid-cols-2 border border-slate-800 dark:border-slate-600 sm:order-none sm:ml-auto sm:flex sm:w-auto sm:border-0"
         >
           <a
-            class="border-b border-r border-slate-300 px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm"
+            class="border-b border-r border-slate-300 dark:border-slate-700 px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm"
             href="./index.html"
             >Home</a
           >
           <a
-            class="border-b border-slate-300 bg-brand-600 text-white px-2 py-2.5 text-center text-xs sm:border sm:border-slate-800 sm:px-3.5 sm:text-sm"
+            class="border-b border-slate-300 dark:border-slate-700 bg-brand-600 text-white px-2 py-2.5 text-center text-xs sm:border sm:border-slate-800 sm:dark:border-slate-600 sm:px-3.5 sm:text-sm"
             href='./portfolio.html'
             >Portfolio</a
           >
           <a
-            class="border-r border-slate-300 px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm"
+            class="border-r border-slate-300 dark:border-slate-700 px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm"
             href="./project.html"
             >Project</a
           >
@@ -49,23 +53,24 @@
             >Contact</a
           >
         </nav>
+        <button id="theme-toggle" type="button" aria-pressed="false" class="ml-auto cursor-pointer border border-slate-800 dark:border-slate-600 px-3 py-2 text-xs sm:ml-0 sm:text-sm"><span id="theme-toggle-label">Donkere modus</span></button>
       </header>
 
       <section
         aria-label="Hoofdinhoud"
         class="grid lg:grid-cols-[minmax(0,1fr)_260px]"
       >
-        <main class="min-w-0 lg:border-r lg:border-slate-800">
+        <main class="min-w-0 lg:border-r lg:border-slate-800 lg:dark:border-slate-600">
           <section
-            class="min-h-[280px] border-b border-slate-800 px-5 py-12 sm:px-8 md:px-10 md:py-14 lg:px-12 lg:py-16"
+            class="min-h-[280px] border-b border-slate-800 dark:border-slate-600 px-5 py-12 sm:px-8 md:px-10 md:py-14 lg:px-12 lg:py-16"
           >
-            <p class="mb-6 text-[10px] tracking-widest text-slate-600">
+            <p class="mb-6 text-[10px] tracking-widest text-slate-600 dark:text-slate-300">
               PORTFOLIO
             </p>
             <h1 class="mb-3.5 text-4xl font-medium sm:text-5xl lg:text-7xl">
               Mijn projecten
             </h1>
-            <p class="max-w-2xl text-lg leading-relaxed text-slate-600">
+            <p class="max-w-2xl text-lg leading-relaxed text-slate-600 dark:text-slate-300">
               Zes stage- en schoolprojecten waarin infrastructuur, monitoring,
               support en ontwikkeling samenkomen.
             </p>
@@ -78,16 +83,30 @@
               aria-live="polite"
               class="grid gap-5 md:grid-cols-2"
             >
-              <p class="text-sm text-slate-600 md:col-span-2">Projecten laden…</p>
+              <p class="text-sm text-slate-600 dark:text-slate-300 md:col-span-2">Projecten laden…</p>
             </section>
+
+            <!-- Sjabloon voor één projectkaart: js/portfolio.js vult het in met data uit data/projects.json. -->
+            <template id="project-card-template">
+              <article class="border border-slate-800 dark:border-slate-600 p-3 sm:p-4">
+                <figure class="relative mb-5 grid aspect-[16/10] place-items-center overflow-hidden border border-slate-800 dark:border-slate-600 bg-slate-100 dark:bg-slate-800">
+                  <img class="absolute inset-0 h-full w-full object-cover" src="" alt="" width="800" height="533" loading="lazy" />
+                  <figcaption class="sr-only"></figcaption>
+                </figure>
+                <small class="text-[9px] text-slate-600 dark:text-slate-300"></small>
+                <h2 class="my-2.5 text-xl font-medium"></h2>
+                <p class="mb-5 text-sm leading-relaxed text-slate-600 dark:text-slate-300"></p>
+                <a class="block w-full border border-slate-800 dark:border-slate-600 px-4 py-3 text-center text-sm hover:bg-brand-50 dark:hover:bg-slate-800" href="">Meer informatie &rarr;</a>
+              </article>
+            </template>
           </section>
         </main>
 
         <aside
-          class="border-t border-slate-800 bg-slate-100 p-6 md:grid md:grid-cols-2 md:gap-x-12 lg:block lg:border-t-0"
+          class="border-t border-slate-800 dark:border-slate-600 bg-slate-100 dark:bg-slate-800 p-6 md:grid md:grid-cols-2 md:gap-x-12 lg:block lg:border-t-0"
         >
           <p
-            class="mb-6 text-[10px] tracking-widest text-slate-600 md:col-span-2 lg:col-span-1"
+            class="mb-6 text-[10px] tracking-widest text-slate-600 dark:text-slate-300 md:col-span-2 lg:col-span-1"
           >
             FILTERS / EXTRA
           </p>
@@ -101,11 +120,10 @@
       </section>
 
       <footer
-        class="flex flex-col items-start gap-3 border-t border-slate-800 px-6 py-5 text-xs text-slate-600 sm:min-h-[72px] sm:flex-row sm:items-center sm:justify-between"
+        class="flex flex-col items-start gap-3 border-t border-slate-800 dark:border-slate-600 px-6 py-5 text-xs text-slate-600 dark:text-slate-300 sm:min-h-[72px] sm:flex-row sm:items-center sm:justify-between"
       >
-        <p>Jurre Claessens</p>
-        <p>jurre.claessens@student.ap.be</p>
-        <p>© 2026</p>
+        <p>&copy; <span id="current-year">2026</span> Jurre Claessens</p>
+        <p><a href="mailto:jurre.claessens@student.ap.be">jurre.claessens@student.ap.be</a></p>
       </footer>
     </section>
   </body>
