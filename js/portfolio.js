@@ -12,36 +12,29 @@ function el(tag, className, text) {
   return node;
 }
 
-function createProjectCard(project) {
-  const article = el("article", "border border-slate-800 p-3 sm:p-4");
+const cardTemplate = document.getElementById("project-card-template");
 
-  const figure = el(
-    "figure",
-    "relative mb-5 grid aspect-[16/10] place-items-center overflow-hidden border border-slate-800 bg-slate-100"
-  );
-  const img = el("img", "absolute inset-0 h-full w-full object-cover");
+// Kloont de <template> uit portfolio.html en vult de kaart met de projectgegevens.
+function createProjectCard(project) {
+  const card = cardTemplate.content.firstElementChild.cloneNode(true);
+
+  const img = card.querySelector("img");
   img.src = project.image.src;
   img.alt = project.image.alt;
-  img.loading = "lazy";
-  figure.append(img, el("figcaption", "sr-only", project.image.caption));
+  img.width = project.image.width;
+  img.height = project.image.height;
 
-  const meta = el("small", "text-[9px] text-slate-600", `PROJECT ${project.number} · ${project.label}`);
-  const title = el("h2", "my-2.5 text-xl font-medium", project.title);
-  const summary = el("p", "mb-5 text-sm leading-relaxed text-slate-600", project.summary);
+  card.querySelector("figcaption").textContent = project.image.caption;
+  card.querySelector("small").textContent = `PROJECT ${project.number} · ${project.label}`;
+  card.querySelector("h2").textContent = project.title;
+  card.querySelector("p").textContent = project.summary;
+  card.querySelector("a").href = project.url;
 
-  const link = el(
-    "a",
-    "block w-full border border-slate-800 px-4 py-3 text-center text-sm hover:bg-brand-50",
-    "Meer informatie →"
-  );
-  link.href = project.url;
-
-  article.append(figure, meta, title, summary, link);
-  return article;
+  return card;
 }
 
 function createCategoryItem(label, count) {
-  return el("li", "border-b border-slate-300 py-3", `${label} (${count})`);
+  return el("li", "border-b border-slate-300 dark:border-slate-700 py-3", `${label} (${count})`);
 }
 
 function renderProjects(projects) {
@@ -61,7 +54,7 @@ function renderError() {
   projectGrid.replaceChildren(
     el(
       "p",
-      "text-sm text-slate-600 md:col-span-2",
+      "text-sm text-slate-600 dark:text-slate-300 md:col-span-2",
       "De projecten konden niet geladen worden. Probeer de pagina later opnieuw."
     )
   );

@@ -5,70 +5,75 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Portfolio van Jurre Claessens, student Systeem- en Netwerkbeheer" />
     <title>Jurre Claessens | Systeem- en Netwerkbeheer</title>
-     <link rel="stylesheet" href="./CSS/input.css" />
-     <link rel="stylesheet" href="./CSS/tailwind.css" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="./favicon.ico" sizes="32x32" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="stylesheet" href="./CSS/tailwind.css" />
+    <script src="./js/dark-mode.js"></script>
+    <script src="./js/script.js" defer></script>
   </head>
-  <body class="m-0 bg-slate-950 font-sans text-slate-900">
-    <section aria-label="Homepagina" class="mx-2.5 my-2.5 min-h-[calc(100vh-20px)] border border-slate-800 bg-white sm:mx-4 sm:my-4 lg:mx-auto lg:my-5 lg:min-h-[calc(100vh-40px)] lg:max-w-7xl">
-      <header class="flex flex-wrap items-center gap-4 border-b border-slate-800 p-3.5 sm:gap-10 sm:px-6">
-        <a class="h-12 w-12 overflow-hidden rounded-full border border-slate-800" href="./index.html" aria-label="Naar de homepagina">
-          <img class="h-full w-full object-cover" src="./images/jurre-claessens-logo.jpg" alt="Logo van Jurre Claessens" />
+  <body class="m-0 bg-slate-950 font-sans text-slate-900 dark:text-slate-100">
+    <section aria-label="Homepagina" class="mx-2.5 my-2.5 min-h-[calc(100vh-20px)] border border-slate-800 dark:border-slate-600 bg-white dark:bg-slate-900 sm:mx-4 sm:my-4 lg:mx-auto lg:my-5 lg:min-h-[calc(100vh-40px)] lg:max-w-7xl">
+      <header class="flex flex-wrap items-center gap-4 border-b border-slate-800 dark:border-slate-600 p-3.5 sm:gap-10 sm:px-6">
+        <a class="h-12 w-12 overflow-hidden rounded-full border border-slate-800 dark:border-slate-600" href="./index.html" aria-label="Naar de homepagina">
+          <img width="256" height="256" class="h-full w-full object-cover" src="./images/jurre-claessens-logo.webp" alt="Logo van Jurre Claessens" />
         </a>
-        <nav aria-label="Hoofdnavigatie" class="order-2 grid w-full grid-cols-2 border border-slate-800 sm:order-none sm:ml-auto sm:flex sm:w-auto sm:border-0">
-          <a class="border-b border-r border-slate-300 bg-brand-600 text-white px-2 py-2.5 text-center text-xs sm:border sm:border-slate-800 sm:px-3.5 sm:text-sm" href="./index.html">Home</a>
-          <a class="border-b border-slate-300 px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm" href="./portfolio.html">Portfolio</a>
-          <a class="border-r border-slate-300 px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm" href="./project.html">Project</a>
+        <nav aria-label="Hoofdnavigatie" class="order-2 grid w-full grid-cols-2 border border-slate-800 dark:border-slate-600 sm:order-none sm:ml-auto sm:flex sm:w-auto sm:border-0">
+          <a class="border-b border-r border-slate-300 dark:border-slate-700 bg-brand-600 text-white px-2 py-2.5 text-center text-xs sm:border sm:border-slate-800 sm:dark:border-slate-600 sm:px-3.5 sm:text-sm" href="./index.html">Home</a>
+          <a class="border-b border-slate-300 dark:border-slate-700 px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm" href="./portfolio.html">Portfolio</a>
+          <a class="border-r border-slate-300 dark:border-slate-700 px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm" href="./project.html">Project</a>
           <a class="px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm" href="./contact.html">Contact</a>
         </nav>
+        <button id="theme-toggle" type="button" aria-pressed="false" class="ml-auto cursor-pointer border border-slate-800 dark:border-slate-600 px-3 py-2 text-xs sm:ml-0 sm:text-sm"><span id="theme-toggle-label">Donkere modus</span></button>
       </header>
 
       <section aria-label="Hoofdinhoud" class="grid lg:grid-cols-[minmax(0,1fr)_260px]">
-        <main class="min-w-0 lg:border-r lg:border-slate-800">
-          <section class="grid min-h-[510px] items-center gap-10 border-b border-slate-800 px-5 py-12 sm:px-8 md:grid-cols-[1.2fr_1fr] md:px-10 md:py-14 lg:px-12 lg:py-16">
+        <main class="min-w-0 lg:border-r lg:border-slate-800 lg:dark:border-slate-600">
+          <section class="grid min-h-[510px] items-center gap-10 border-b border-slate-800 dark:border-slate-600 px-5 py-12 sm:px-8 md:grid-cols-[1.2fr_1fr] md:px-10 md:py-14 lg:px-12 lg:py-16">
             <header>
-              <p class="mb-6 text-[10px] tracking-widest text-slate-600">HOME / INTRODUCTIE</p>
+              <p class="mb-6 text-[10px] tracking-widest text-slate-600 dark:text-slate-300">HOME / INTRODUCTIE</p>
               <h1 class="mb-3.5 text-4xl font-medium sm:text-5xl lg:text-7xl">Jurre Claessens</h1>
-              <h2 class="mb-5 text-xl font-medium text-slate-600">Student Systeem- en Netwerkbeheer</h2>
-              <p class="max-w-2xl leading-relaxed text-slate-600">Ik ontwerp, configureer en ondersteun betrouwbare IT-omgevingen. Op deze website toon ik mijn ervaring met netwerkinfrastructuur, servermonitoring, ICT-support, virtualisatie en webontwikkeling.</p>
+              <h2 class="mb-5 text-xl font-medium text-slate-600 dark:text-slate-300">Student Systeem- en Netwerkbeheer</h2>
+              <p class="max-w-2xl leading-relaxed text-slate-600 dark:text-slate-300">Ik ontwerp, configureer en ondersteun betrouwbare IT-omgevingen. Op deze website toon ik mijn ervaring met netwerkinfrastructuur, servermonitoring, ICT-support, virtualisatie en webontwikkeling.</p>
               <nav aria-label="Snelkoppelingen" class="mt-8 flex flex-col gap-2.5 sm:flex-row">
                 <a class="border border-brand-700 bg-brand-600 px-4 py-3 text-center text-sm text-white hover:bg-brand-700" href="./portfolio.html">Bekijk portfolio</a>
-                <a class="border border-slate-800 bg-white px-4 py-3 text-center text-sm hover:bg-brand-50" href="./contact.html">Neem contact op</a>
+                <a class="border border-slate-800 dark:border-slate-600 bg-white dark:bg-slate-900 px-4 py-3 text-center text-sm hover:bg-brand-50 dark:hover:bg-slate-800" href="./contact.html">Neem contact op</a>
               </nav>
             </header>
-            <figure class="relative grid aspect-[4/5] w-full max-w-[360px] place-items-center overflow-hidden border border-slate-800 bg-slate-100 md:max-w-none">
+            <figure class="relative grid aspect-[4/5] w-full max-w-[360px] place-items-center overflow-hidden border border-slate-800 dark:border-slate-600 bg-slate-100 dark:bg-slate-800 md:max-w-none">
                 <span class="absolute h-px w-[140%] rotate-[38deg] bg-brand-400"></span>
                 <span class="absolute h-px w-[140%] -rotate-[38deg] bg-brand-400"></span>
-              <figcaption class="z-10 bg-slate-100 px-2.5 py-1.5 text-[10px] text-slate-600">PROFIELFOTO</figcaption>
+              <figcaption class="z-10 bg-slate-100 dark:bg-slate-800 px-2.5 py-1.5 text-[10px] text-slate-600 dark:text-slate-300">PROFIELFOTO</figcaption>
             </figure>
           </section>
 
           <section class="px-5 py-12 sm:px-8 md:px-10 md:py-14 lg:px-12 lg:py-16">
-            <p class="mb-6 text-[10px] tracking-widest text-slate-600">KORTE VOORSTELLING</p>
+            <p class="mb-6 text-[10px] tracking-widest text-slate-600 dark:text-slate-300">KORTE VOORSTELLING</p>
             <section aria-labelledby="over-mij" class="grid gap-6 md:grid-cols-[1fr_1.5fr] md:gap-16">
               <h2 id="over-mij" class="mb-5 text-2xl font-medium sm:text-3xl">Over mij</h2>
               <section aria-label="Introductietekst">
-                <p class="max-w-2xl leading-relaxed text-slate-600">Als student Systeem- en Netwerkbeheer werk ik graag aan infrastructuur die betrouwbaar, overzichtelijk en praktisch te beheren is. Tijdens mijn opleiding en stage deed ik ervaring op met netwerkbekabeling, monitoring, helpdeskondersteuning, Windows Server en VMware.</p>
-                <p class="mt-4 max-w-2xl leading-relaxed text-slate-600">Ik werk gestructureerd: ik breng eerst de situatie in kaart, voer de oplossing nauwkeurig uit en test daarna grondig. Mijn projecten tonen zowel mijn technische ontwikkeling als mijn aandacht voor duidelijke documentatie en ondersteuning van gebruikers.</p>
+                <p class="max-w-2xl leading-relaxed text-slate-600 dark:text-slate-300">Als student Systeem- en Netwerkbeheer werk ik graag aan infrastructuur die betrouwbaar, overzichtelijk en praktisch te beheren is. Tijdens mijn opleiding en stage deed ik ervaring op met netwerkbekabeling, monitoring, helpdeskondersteuning, Windows Server en VMware.</p>
+                <p class="mt-4 max-w-2xl leading-relaxed text-slate-600 dark:text-slate-300">Ik werk gestructureerd: ik breng eerst de situatie in kaart, voer de oplossing nauwkeurig uit en test daarna grondig. Mijn projecten tonen zowel mijn technische ontwikkeling als mijn aandacht voor duidelijke documentatie en ondersteuning van gebruikers.</p>
               </section>
             </section>
           </section>
         </main>
 
-        <aside class="border-t border-slate-800 bg-slate-100 p-6 md:grid md:grid-cols-2 md:gap-x-12 lg:block lg:border-t-0">
-          <p class="mb-6 text-[10px] tracking-widest text-slate-600 md:col-span-2 lg:col-span-1">EXTRA INFORMATIE</p>
+        <aside class="border-t border-slate-800 dark:border-slate-600 bg-slate-100 dark:bg-slate-800 p-6 md:grid md:grid-cols-2 md:gap-x-12 lg:block lg:border-t-0">
+          <p class="mb-6 text-[10px] tracking-widest text-slate-600 dark:text-slate-300 md:col-span-2 lg:col-span-1">EXTRA INFORMATIE</p>
           <section aria-labelledby="volg-mij">
             <h2 id="volg-mij" class="mb-5 text-lg font-medium">Volg mij</h2>
             <ul class="m-0 list-none p-0 text-sm">
-              <li class="border-b border-slate-300 py-3"><a class="underline" href="#">LinkedIn</a></li>
-              <li class="border-b border-slate-300 py-3"><a class="underline" href="https://github.com/JurreClaessens" target="_blank" rel="noopener">GitHub</a></li>
-              <li class="border-b border-slate-300 py-3"><a class="underline" href="mailto:jurre.claessens@student.ap.be">E-mail</a></li>
+              <li class="border-b border-slate-300 dark:border-slate-700 py-3"><a class="underline" href="#">LinkedIn</a></li>
+              <li class="border-b border-slate-300 dark:border-slate-700 py-3"><a class="underline" href="https://github.com/JurreClaessens" target="_blank" rel="noopener">GitHub</a></li>
+              <li class="border-b border-slate-300 dark:border-slate-700 py-3"><a class="underline" href="mailto:jurre.claessens@student.ap.be">E-mail</a></li>
             </ul>
           </section>
         </aside>
       </section>
 
-      <footer class="flex flex-col items-start gap-3 border-t border-slate-800 px-6 py-5 text-xs text-slate-600 sm:min-h-[72px] sm:flex-row sm:items-center sm:justify-between sm:gap-6">
-        <p>Jurre Claessens</p><p>jurre.claessens@student.ap.be</p><p>© 2026</p>
+      <footer class="flex flex-col items-start gap-3 border-t border-slate-800 dark:border-slate-600 px-6 py-5 text-xs text-slate-600 dark:text-slate-300 sm:min-h-[72px] sm:flex-row sm:items-center sm:justify-between sm:gap-6">
+        <p>&copy; <span id="current-year">2026</span> Jurre Claessens</p><p><a href="mailto:jurre.claessens@student.ap.be">jurre.claessens@student.ap.be</a></p>
       </footer>
     </section>
   </body>
