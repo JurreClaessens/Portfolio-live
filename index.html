@@ -5,15 +5,66 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Portfolio van Jurre Claessens, student Systeem- en Netwerkbeheer" />
     <title>Jurre Claessens | Systeem- en Netwerkbeheer</title>
+    <link rel="canonical" href="https://jurre-claessens-portfolio.netlify.app/" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Portfolio Jurre Claessens" />
+    <meta property="og:locale" content="nl_BE" />
+    <meta property="og:url" content="https://jurre-claessens-portfolio.netlify.app/" />
+    <meta property="og:title" content="Jurre Claessens | Systeem- en Netwerkbeheer" />
+    <meta property="og:description" content="Student Systeem- en Netwerkbeheer met ervaring in netwerkinfrastructuur, monitoring, ICT-support en virtualisatie. Bekijk mijn projecten." />
+    <meta property="og:image" content="https://jurre-claessens-portfolio.netlify.app/images/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Jurre Claessens, student Systeem- en Netwerkbeheer: portfolio met stage- en schoolprojecten" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="./favicon.ico" sizes="32x32" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;500;600;700&amp;display=swap" />
     <link rel="stylesheet" href="./CSS/tailwind.css" />
     <script src="./js/dark-mode.js"></script>
     <script src="./js/script.js" defer></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Jurre Claessens",
+        "url": "https://jurre-claessens-portfolio.netlify.app/",
+        "image": "https://jurre-claessens-portfolio.netlify.app/images/jurre-claessens-logo.webp",
+        "jobTitle": "Student Systeem- en Netwerkbeheer",
+        "description": "Student Systeem- en Netwerkbeheer met ervaring in netwerkinfrastructuur, servermonitoring, ICT-support, virtualisatie en webontwikkeling.",
+        "email": "mailto:jurre.claessens@student.ap.be",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Sint-Antonius (Zoersel)",
+          "addressRegion": "Antwerpen",
+          "addressCountry": "BE"
+        },
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "AP Hogeschool Antwerpen"
+        },
+        "knowsAbout": [
+          "Netwerkbeheer",
+          "Systeembeheer",
+          "Servermonitoring",
+          "ICT-support",
+          "Active Directory",
+          "VMware",
+          "Webontwikkeling"
+        ],
+        "sameAs": [
+          "https://github.com/JurreClaessens"
+        ]
+      }
+    </script>
   </head>
   <body class="m-0 bg-slate-950 font-sans text-slate-900 dark:text-slate-100">
-    <section aria-label="Homepagina" class="mx-2.5 my-2.5 min-h-[calc(100vh-20px)] border border-slate-800 dark:border-slate-600 bg-white dark:bg-slate-900 sm:mx-4 sm:my-4 lg:mx-auto lg:my-5 lg:min-h-[calc(100vh-40px)] lg:max-w-7xl">
+    <a class="skip-link" href="#hoofdinhoud">Naar de hoofdinhoud</a>
+    <div class="mx-2.5 my-2.5 min-h-[calc(100vh-20px)] border border-slate-800 dark:border-slate-600 bg-white dark:bg-slate-900 sm:mx-4 sm:my-4 lg:mx-auto lg:my-5 lg:min-h-[calc(100vh-40px)] lg:max-w-7xl">
       <header class="flex flex-wrap items-center gap-4 border-b border-slate-800 dark:border-slate-600 p-3.5 sm:gap-10 sm:px-6">
         <a class="h-12 w-12 overflow-hidden rounded-full border border-slate-800 dark:border-slate-600" href="./index.html" aria-label="Naar de homepagina">
           <img width="256" height="256" class="h-full w-full object-cover" src="./images/jurre-claessens-logo.webp" alt="Logo van Jurre Claessens" />
@@ -27,8 +78,8 @@
         <button id="theme-toggle" type="button" aria-pressed="false" class="ml-auto cursor-pointer border border-slate-800 dark:border-slate-600 px-3 py-2 text-xs sm:ml-0 sm:text-sm"><span id="theme-toggle-label">Donkere modus</span></button>
       </header>
 
-      <section aria-label="Hoofdinhoud" class="grid lg:grid-cols-[minmax(0,1fr)_260px]">
-        <main class="min-w-0 lg:border-r lg:border-slate-800 lg:dark:border-slate-600">
+      <div class="grid lg:grid-cols-[minmax(0,1fr)_260px]">
+        <main id="hoofdinhoud" tabindex="-1" class="min-w-0 lg:border-r lg:border-slate-800 lg:dark:border-slate-600">
           <section class="grid min-h-[510px] items-center gap-10 border-b border-slate-800 dark:border-slate-600 px-5 py-12 sm:px-8 md:grid-cols-[1.2fr_1fr] md:px-10 md:py-14 lg:px-12 lg:py-16">
             <header>
               <p class="mb-6 text-[10px] tracking-widest text-slate-600 dark:text-slate-300">HOME / INTRODUCTIE</p>
@@ -70,11 +121,11 @@
             </ul>
           </section>
         </aside>
-      </section>
+      </div>
 
       <footer class="flex flex-col items-start gap-3 border-t border-slate-800 dark:border-slate-600 px-6 py-5 text-xs text-slate-600 dark:text-slate-300 sm:min-h-[72px] sm:flex-row sm:items-center sm:justify-between sm:gap-6">
         <p>&copy; <span id="current-year">2026</span> Jurre Claessens</p><p><a href="mailto:jurre.claessens@student.ap.be">jurre.claessens@student.ap.be</a></p>
       </footer>
-    </section>
+    </div>
   </body>
 </html>

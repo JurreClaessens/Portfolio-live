@@ -9,12 +9,16 @@
     <link rel="icon" href="https://jurre-claessens-portfolio.netlify.app/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="https://jurre-claessens-portfolio.netlify.app/favicon.ico" sizes="32x32" />
     <link rel="apple-touch-icon" href="https://jurre-claessens-portfolio.netlify.app/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;500;600;700&amp;display=swap" />
     <link rel="stylesheet" href="https://jurre-claessens-portfolio.netlify.app/CSS/tailwind.css" />
     <script src="https://jurre-claessens-portfolio.netlify.app/js/dark-mode.js"></script>
     <script src="https://jurre-claessens-portfolio.netlify.app/js/script.js" defer></script>
   </head>
   <body class="m-0 bg-slate-950 font-sans text-slate-900 dark:text-slate-100">
-    <section aria-label="Pagina niet gevonden" class="mx-2.5 my-2.5 flex min-h-[calc(100vh-20px)] flex-col border border-slate-800 dark:border-slate-600 bg-white dark:bg-slate-900 sm:mx-4 sm:my-4 lg:mx-auto lg:my-5 lg:min-h-[calc(100vh-40px)] lg:max-w-7xl">
+    <a class="skip-link" href="#hoofdinhoud">Naar de hoofdinhoud</a>
+    <div class="mx-2.5 my-2.5 flex min-h-[calc(100vh-20px)] flex-col border border-slate-800 dark:border-slate-600 bg-white dark:bg-slate-900 sm:mx-4 sm:my-4 lg:mx-auto lg:my-5 lg:min-h-[calc(100vh-40px)] lg:max-w-7xl">
       <header class="flex flex-wrap items-center gap-4 border-b border-slate-800 dark:border-slate-600 p-3.5 sm:gap-10 sm:px-6">
         <a class="h-12 w-12 overflow-hidden rounded-full border border-slate-800 dark:border-slate-600" href="https://jurre-claessens-portfolio.netlify.app/index.html" aria-label="Naar de homepagina">
           <img width="256" height="256" class="h-full w-full object-cover" src="https://jurre-claessens-portfolio.netlify.app/images/jurre-claessens-logo.webp" alt="Logo van Jurre Claessens" />
@@ -25,7 +29,7 @@
         <button id="theme-toggle" type="button" aria-pressed="false" class="ml-auto cursor-pointer border border-slate-800 dark:border-slate-600 px-3 py-2 text-xs sm:ml-0 sm:text-sm"><span id="theme-toggle-label">Donkere modus</span></button>
       </header>
 
-      <main class="flex flex-1 flex-col justify-center px-5 py-16 sm:px-8 md:px-10 lg:px-12">
+      <main id="hoofdinhoud" tabindex="-1" class="flex flex-1 flex-col justify-center px-5 py-16 sm:px-8 md:px-10 lg:px-12">
         <p class="mb-6 text-[10px] tracking-widest text-slate-600 dark:text-slate-300">FOUT 404</p>
         <h1 class="mb-3.5 text-4xl font-medium sm:text-5xl lg:text-7xl">Pagina niet gevonden</h1>
         <p class="mb-8 max-w-2xl text-lg leading-relaxed text-slate-600 dark:text-slate-300">De pagina die je zoekt bestaat niet (meer) of het adres bevat een tikfout. Ga terug naar de startpagina of bekijk mijn projecten.</p>
@@ -36,6 +40,6 @@
       </main>
 
       <footer class="flex flex-col items-start gap-3 border-t border-slate-800 dark:border-slate-600 px-6 py-5 text-xs text-slate-600 dark:text-slate-300 sm:min-h-[72px] sm:flex-row sm:items-center sm:justify-between"><p>&copy; <span id="current-year">2026</span> Jurre Claessens</p><p><a href="mailto:jurre.claessens@student.ap.be">jurre.claessens@student.ap.be</a></p></footer>
-    </section>
+    </div>
   </body>
 </html>

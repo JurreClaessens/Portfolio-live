@@ -5,18 +5,34 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Stage- en schoolprojecten van Jurre Claessens rond netwerken, monitoring, support, webontwikkeling en serverbeheer" />
     <title>Portfolio | Jurre Claessens</title>
+    <link rel="canonical" href="https://jurre-claessens-portfolio.netlify.app/portfolio.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Portfolio Jurre Claessens" />
+    <meta property="og:locale" content="nl_BE" />
+    <meta property="og:url" content="https://jurre-claessens-portfolio.netlify.app/portfolio.html" />
+    <meta property="og:title" content="Mijn projecten | Jurre Claessens" />
+    <meta property="og:description" content="Zes stage- en schoolprojecten over netwerken, servermonitoring, helpdesk, Active Directory en webontwikkeling." />
+    <meta property="og:image" content="https://jurre-claessens-portfolio.netlify.app/images/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Jurre Claessens, student Systeem- en Netwerkbeheer: portfolio met stage- en schoolprojecten" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="./favicon.ico" sizes="32x32" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;500;600;700&amp;display=swap" />
     <link rel="stylesheet" href="./CSS/tailwind.css" />
     <script src="./js/dark-mode.js"></script>
     <script src="./js/script.js" defer></script>
     <script src="./js/portfolio.js" defer></script>
+    <noscript><style>#project-grid { display: none; }</style></noscript>
   </head>
   <body class="m-0 bg-slate-950 font-sans text-slate-900 dark:text-slate-100">
-    <section
-      aria-label="Portfoliopagina"
-      class="mx-2.5 my-2.5 min-h-[calc(100vh-20px)] border border-slate-800 dark:border-slate-600 bg-white dark:bg-slate-900 sm:mx-4 sm:my-4 lg:mx-auto lg:my-5 lg:max-w-7xl"
+    <a class="skip-link" href="#hoofdinhoud">Naar de hoofdinhoud</a>
+    <div class="mx-2.5 my-2.5 min-h-[calc(100vh-20px)] border border-slate-800 dark:border-slate-600 bg-white dark:bg-slate-900 sm:mx-4 sm:my-4 lg:mx-auto lg:my-5 lg:max-w-7xl"
     >
       <header
         class="flex flex-wrap items-center gap-4 border-b border-slate-800 dark:border-slate-600 p-3.5 sm:gap-10 sm:px-6"
@@ -56,11 +72,9 @@
         <button id="theme-toggle" type="button" aria-pressed="false" class="ml-auto cursor-pointer border border-slate-800 dark:border-slate-600 px-3 py-2 text-xs sm:ml-0 sm:text-sm"><span id="theme-toggle-label">Donkere modus</span></button>
       </header>
 
-      <section
-        aria-label="Hoofdinhoud"
-        class="grid lg:grid-cols-[minmax(0,1fr)_260px]"
+      <div class="grid lg:grid-cols-[minmax(0,1fr)_260px]"
       >
-        <main class="min-w-0 lg:border-r lg:border-slate-800 lg:dark:border-slate-600">
+        <main id="hoofdinhoud" tabindex="-1" class="min-w-0 lg:border-r lg:border-slate-800 lg:dark:border-slate-600">
           <section
             class="min-h-[280px] border-b border-slate-800 dark:border-slate-600 px-5 py-12 sm:px-8 md:px-10 md:py-14 lg:px-12 lg:py-16"
           >
@@ -86,6 +100,20 @@
               <p class="text-sm text-slate-600 dark:text-slate-300 md:col-span-2">Projecten laden…</p>
             </section>
 
+            <noscript>
+              <section aria-labelledby="projectenlijst" class="md:col-span-2">
+                <h2 id="projectenlijst" class="mb-5 text-xl font-medium">Alle projecten</h2>
+                <ul class="m-0 list-none p-0 text-sm">
+                <li class="border-b border-slate-300 dark:border-slate-700 py-3"><a class="underline" href="./project.html">Project 01: Netwerk- en alarmeringsupgrade</a></li>
+                <li class="border-b border-slate-300 dark:border-slate-700 py-3"><a class="underline" href="./project-uptime.html">Project 02: Dashboard voor serveruptime</a></li>
+                <li class="border-b border-slate-300 dark:border-slate-700 py-3"><a class="underline" href="./project-helpdesk.html">Project 03: First- en second-line support</a></li>
+                <li class="border-b border-slate-300 dark:border-slate-700 py-3"><a class="underline" href="./project-portfolio.html">Project 04: Opbouw portfoliosite</a></li>
+                <li class="border-b border-slate-300 dark:border-slate-700 py-3"><a class="underline" href="./project-active-directory.html">Project 05: Windows AD-omgeving in VMware</a></li>
+                <li class="border-b border-slate-300 dark:border-slate-700 py-3"><a class="underline" href="./project-bedrijfsnetwerk.html">Project 06: Netwerk voor een fictief bedrijf</a></li>
+                </ul>
+              </section>
+            </noscript>
+
             <!-- Sjabloon voor één projectkaart: js/portfolio.js vult het in met data uit data/projects.json. -->
             <template id="project-card-template">
               <article class="border border-slate-800 dark:border-slate-600 p-3 sm:p-4">
@@ -93,7 +121,7 @@
                   <img class="absolute inset-0 h-full w-full object-cover" src="" alt="" width="800" height="533" loading="lazy" />
                   <figcaption class="sr-only"></figcaption>
                 </figure>
-                <small class="text-[9px] text-slate-600 dark:text-slate-300"></small>
+                <small class="text-[10px] text-slate-600 dark:text-slate-300"></small>
                 <h2 class="my-2.5 text-xl font-medium"></h2>
                 <p class="mb-5 text-sm leading-relaxed text-slate-600 dark:text-slate-300"></p>
                 <a class="block w-full border border-slate-800 dark:border-slate-600 px-4 py-3 text-center text-sm hover:bg-brand-50 dark:hover:bg-slate-800" href="">Meer informatie &rarr;</a>
@@ -117,7 +145,7 @@
             <ul id="category-list" class="m-0 list-none p-0 text-sm"></ul>
           </section>
         </aside>
-      </section>
+      </div>
 
       <footer
         class="flex flex-col items-start gap-3 border-t border-slate-800 dark:border-slate-600 px-6 py-5 text-xs text-slate-600 dark:text-slate-300 sm:min-h-[72px] sm:flex-row sm:items-center sm:justify-between"
@@ -125,6 +153,6 @@
         <p>&copy; <span id="current-year">2026</span> Jurre Claessens</p>
         <p><a href="mailto:jurre.claessens@student.ap.be">jurre.claessens@student.ap.be</a></p>
       </footer>
-    </section>
+    </div>
   </body>
 </html>
