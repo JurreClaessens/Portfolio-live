@@ -1,0 +1,19 @@
+# robots.txt voor https://jurre-claessens-portfolio.netlify.app/
+
+# Zoekmachines mogen de hele site bekijken.
+User-agent: *
+Allow: /
+
+# AI-robots: toegelaten.
+# Ik laat AI-robots toe omdat mijn portfolio bedoeld is om gevonden te worden, ook door recruiters die met AI-tools naar stagiairs zoeken.
+# Er staat geen vertrouwelijke informatie op de site, dus het voordeel van zichtbaarheid weegt voor mij zwaarder dan het nadeel.
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://jurre-claessens-portfolio.netlify.app/sitemap.xml

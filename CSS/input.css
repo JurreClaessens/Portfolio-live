@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Arimo:wght@400;500;600;700&display=swap");
+/* Het lettertype Arimo wordt in de <head> van elke pagina geladen (sneller dan @import). */
 @import "tailwindcss";
 
 /* Dark mode via een klasse op <html>: js/dark-mode.js zet of verwijdert "dark". */
@@ -18,4 +18,29 @@
 .dark .leaflet-popup-tip {
   background-color: var(--color-slate-800);
   color: var(--color-slate-100);
+}
+
+/* Skip-link: onzichtbaar tot hij focus krijgt met het toetsenbord. */
+.skip-link {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 1000;
+  padding: 0.75rem 1rem;
+  background-color: var(--color-brand-600);
+  color: #fff;
+  font-size: 0.875rem;
+  transform: translateY(-200%);
+}
+.skip-link:focus {
+  transform: none;
+}
+
+/* Duidelijke focusrand voor toetsenbordgebruikers, in de lichte en de donkere stand. */
+:focus-visible {
+  outline: 3px solid var(--color-brand-400);
+  outline-offset: 2px;
+}
+#hoofdinhoud:focus {
+  outline: none;
 }
