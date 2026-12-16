@@ -23,7 +23,7 @@
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;500;600;700&amp;display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" />
     <link rel="stylesheet" href="./CSS/tailwind.css" />
     <script src="./js/dark-mode.js"></script>
     <script src="./js/script.js" defer></script>
@@ -56,87 +56,160 @@
         }
       }
     </script>
+  
+  
+  
+  
   </head>
-  <body class="m-0 bg-slate-950 font-sans text-slate-900 dark:text-slate-100">
+  <body>
     <a class="skip-link" href="#hoofdinhoud">Naar de hoofdinhoud</a>
-    <div class="mx-2.5 my-2.5 min-h-[calc(100vh-20px)] border border-slate-800 dark:border-slate-600 bg-white dark:bg-slate-900 sm:mx-4 sm:my-4 lg:mx-auto lg:my-5 lg:max-w-7xl">
-      <header class="flex flex-wrap items-center gap-4 border-b border-slate-800 dark:border-slate-600 p-3.5 sm:gap-10 sm:px-6">
-        <a class="h-12 w-12 overflow-hidden rounded-full border border-slate-800 dark:border-slate-600" href="./index.html" aria-label="Naar de homepagina">
-          <img width="256" height="256" class="h-full w-full object-cover" src="./images/jurre-claessens-logo.webp" alt="Logo van Jurre Claessens" />
+    <header class="sticky top-0 z-50 border-b border-ink-200 bg-ink-50/90 backdrop-blur dark:border-ink-800 dark:bg-ink-950/90">
+      <div class="container-site flex flex-wrap items-center gap-x-6 gap-y-2 py-3">
+        <a class="flex items-center gap-3 rounded-md" href="./index.html">
+          <img width="256" height="256" class="h-10 w-10 rounded-full" src="./images/jurre-claessens-logo.webp" alt="" />
+          <span class="leading-tight"><span class="block font-display text-lg font-semibold">Jurre Claessens</span><span class="block text-xs text-ink-500 dark:text-ink-400">Systeem- en netwerkbeheer</span></span>
         </a>
-        <nav aria-label="Hoofdnavigatie" class="order-2 grid w-full grid-cols-2 border border-slate-800 dark:border-slate-600 sm:order-none sm:ml-auto sm:flex sm:w-auto sm:border-0">
-          <a class="border-b border-r border-slate-300 dark:border-slate-700 px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm" href="./index.html">Home</a><a class="border-b border-slate-300 dark:border-slate-700 px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm" href="./portfolio.html">Portfolio</a><a class="border-r border-slate-300 dark:border-slate-700 bg-brand-600 text-white px-2 py-2.5 text-center text-xs sm:border sm:border-slate-800 sm:dark:border-slate-600 sm:px-3.5 sm:text-sm" href="./project.html">Project</a><a class="px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm" href="./contact.html">Contact</a>
+        <nav aria-label="Hoofdnavigatie" class="order-3 -mx-3 flex w-full gap-1 overflow-x-auto sm:order-none sm:mx-0 sm:ml-auto sm:w-auto">
+          <a class="nav-link" href="./index.html">Home</a><a class="nav-link" href="./portfolio.html" aria-current="page">Projecten</a><a class="nav-link" href="./index.html#over-mij">Over mij</a><a class="nav-link" href="./contact.html">Contact</a>
         </nav>
-        <button id="theme-toggle" type="button" aria-pressed="false" class="ml-auto cursor-pointer border border-slate-800 dark:border-slate-600 px-3 py-2 text-xs sm:ml-0 sm:text-sm"><span id="theme-toggle-label">Donkere modus</span></button>
-      </header>
-
-      <div class="grid lg:grid-cols-[minmax(0,1fr)_260px]">
-        <main id="hoofdinhoud" tabindex="-1" class="min-w-0 lg:border-r lg:border-slate-800 lg:dark:border-slate-600">
-          <section class="grid min-h-[280px] items-start gap-8 border-b border-slate-800 dark:border-slate-600 px-5 py-12 sm:px-8 md:grid-cols-[minmax(0,1fr)_auto] md:px-10 md:py-14 lg:px-12 lg:py-16">
-            <header><p class="mb-6 text-[10px] tracking-widest text-slate-600 dark:text-slate-300">PROJECT 04 / WEBONTWIKKELING</p><h1 class="mb-3.5 text-4xl font-medium sm:text-5xl lg:text-7xl">Opbouw portfoliosite</h1><p class="max-w-2xl leading-relaxed text-slate-600 dark:text-slate-300">Ontwerp en realisatie van een responsieve website waarop mijn technische profiel en projecten helder worden gepresenteerd.</p></header>
-            <a class="w-full border border-slate-800 dark:border-slate-600 px-4 py-3 text-center text-sm hover:bg-brand-50 dark:hover:bg-slate-800 md:w-auto md:justify-self-end" href="./portfolio.html">← Terug naar portfolio</a>
-          </section>
-
-          <section class="px-5 py-12 sm:px-8 md:px-10 md:py-14 lg:px-12 lg:py-16">
-            <figure class="relative grid aspect-[16/7] place-items-center overflow-hidden border border-slate-800 dark:border-slate-600 bg-slate-100 dark:bg-slate-800"><img fetchpriority="high" width="1280" height="1600" class="absolute inset-0 h-full w-full object-cover" src="./images/projects/portfolio-hero.webp" alt="Scherm met een moderne website-interface" /><figcaption class="sr-only">Ontwerp van een digitale interface. Foto door Daniel Korpai via Unsplash.</figcaption></figure>
-            <section aria-labelledby="probleem-en-doel" class="grid gap-4 border-b border-slate-800 dark:border-slate-600 py-12 md:grid-cols-[1fr_1.5fr] md:gap-16 md:py-16"><header><p class="mb-6 text-[10px] tracking-widest text-slate-600 dark:text-slate-300">DE OPDRACHT</p><h2 id="probleem-en-doel" class="mb-5 text-2xl font-medium sm:text-3xl">Probleem en doel</h2></header><p class="max-w-2xl leading-relaxed text-slate-600 dark:text-slate-300">Ik wilde mijn stage- en schoolprojecten op één professionele plek verzamelen. De website moest overzichtelijk zijn, goed werken op verschillende schermgroottes en bezoekers snel naar relevante informatie leiden. Daarbij koos ik bewust voor een semantische structuur en een consistente visuele stijl.</p></section>
-            <section aria-label="Projectfasen" class="grid gap-4 border-b border-slate-800 dark:border-slate-600 py-12 md:grid-cols-3 md:py-16">
-              <article class="min-h-40 border border-slate-800 dark:border-slate-600 p-5"><small class="text-slate-600 dark:text-slate-300">01</small><h2 class="mb-5 mt-8 text-xl font-medium">Structuur</h2><p class="text-sm leading-relaxed text-slate-600 dark:text-slate-300">Ik bepaalde de inhoud, pagina-indeling en navigatie en werkte de belangrijkste gebruikersroutes uit in wireframes.</p></article>
-              <article class="min-h-40 border border-slate-800 dark:border-slate-600 p-5"><small class="text-slate-600 dark:text-slate-300">02</small><h2 class="mb-5 mt-8 text-xl font-medium">Realisatie</h2><p class="text-sm leading-relaxed text-slate-600 dark:text-slate-300">Ik bouwde de pagina’s met semantische HTML en Tailwind CSS en maakte de lay-out responsief voor mobiel en desktop.</p></article>
-              <article class="min-h-40 border border-slate-800 dark:border-slate-600 p-5"><small class="text-slate-600 dark:text-slate-300">03</small><h2 class="mb-5 mt-8 text-xl font-medium">Verfijning</h2><p class="text-sm leading-relaxed text-slate-600 dark:text-slate-300">Ik vulde de site met eigen inhoud, optimaliseerde beelden en controleerde navigatie, leesbaarheid en consistentie.</p></article>
-            </section>
-            <section aria-labelledby="in-beeld" class="border-b border-slate-800 dark:border-slate-600 py-12 md:py-16">
-              <p class="mb-6 text-[10px] tracking-widest text-slate-600 dark:text-slate-300">IN BEELD</p>
-              <h2 id="in-beeld" class="mb-5 text-2xl font-medium sm:text-3xl">Schermafbeeldingen van de site</h2>
-              <section id="slideshow" aria-roledescription="carrousel" aria-label="Schermafbeeldingen van de portfoliosite" class="border border-slate-800 dark:border-slate-600">
-                <ul class="m-0 list-none p-0" aria-live="polite">
-                <li class="slide" aria-roledescription="dia" aria-label="1 van 4">
-                  <figure>
-                    <img width="1280" height="800" class="aspect-[16/10] w-full border-b border-slate-800 dark:border-slate-600 object-cover object-top" src="./images/projects/site-home.webp" alt="Homepagina van de portfoliosite op een laptopscherm, met naam, korte introductie en knoppen naar portfolio en contact" loading="lazy" />
-                    <figcaption class="p-4 text-sm leading-relaxed text-slate-600 dark:text-slate-300">De homepagina: korte voorstelling en snelle links naar het portfolio en de contactpagina.</figcaption>
-                  </figure>
-                </li>
-                <li class="slide" hidden aria-roledescription="dia" aria-label="2 van 4">
-                  <figure>
-                    <img width="1280" height="800" class="aspect-[16/10] w-full border-b border-slate-800 dark:border-slate-600 object-cover object-top" src="./images/projects/site-portfolio.webp" alt="Portfoliopagina met zes projectkaarten in twee kolommen en een zijbalk met categorieën" loading="lazy" />
-                    <figcaption class="p-4 text-sm leading-relaxed text-slate-600 dark:text-slate-300">Het projectoverzicht: de kaarten worden met JavaScript opgebouwd uit een JSON-bestand en een &lt;template&gt;.</figcaption>
-                  </figure>
-                </li>
-                <li class="slide" hidden aria-roledescription="dia" aria-label="3 van 4">
-                  <figure>
-                    <img width="1280" height="800" class="aspect-[16/10] w-full border-b border-slate-800 dark:border-slate-600 object-cover object-top" src="./images/projects/site-dark-mode.webp" alt="Projectpagina over de serveruptime in de donkere stand, met donkere achtergrond en lichte tekst" loading="lazy" />
-                    <figcaption class="p-4 text-sm leading-relaxed text-slate-600 dark:text-slate-300">Dark mode: met de knop in de header schakel je op elke pagina tussen een lichte en een donkere stand.</figcaption>
-                  </figure>
-                </li>
-                <li class="slide" hidden aria-roledescription="dia" aria-label="4 van 4">
-                  <figure>
-                    <img width="1280" height="800" class="aspect-[16/10] w-full border-b border-slate-800 dark:border-slate-600 object-cover object-top" src="./images/projects/site-404.webp" alt="Foutpagina 404 in dezelfde stijl als de site, met de melding pagina niet gevonden en een knop naar de startpagina" loading="lazy" />
-                    <figcaption class="p-4 text-sm leading-relaxed text-slate-600 dark:text-slate-300">De eigen 404-pagina: een korte uitleg en een link terug naar de startpagina, in dezelfde huisstijl.</figcaption>
-                  </figure>
-                </li>
-                </ul>
-                <nav aria-label="Slideshow-bediening" class="flex items-center justify-between gap-4 border-t border-slate-800 dark:border-slate-600 p-3">
-                  <button type="button" data-slide="prev" class="cursor-pointer border border-slate-800 dark:border-slate-600 px-4 py-2 text-sm hover:bg-brand-50 dark:hover:bg-slate-800">&larr; Vorige</button>
-                  <p class="text-xs text-slate-600 dark:text-slate-300"><span data-slide-current>1</span> / 4</p>
-                  <button type="button" data-slide="next" class="cursor-pointer border border-slate-800 dark:border-slate-600 px-4 py-2 text-sm hover:bg-brand-50 dark:hover:bg-slate-800">Volgende &rarr;</button>
-                </nav>
-              </section>
-            </section>
-            <section aria-labelledby="eindresultaat" class="grid items-center gap-8 pt-12 md:grid-cols-2 md:gap-16 md:pt-16">
-              <figure class="relative grid aspect-[16/10] place-items-center overflow-hidden border border-slate-800 dark:border-slate-600 bg-slate-100 dark:bg-slate-800"><img width="800" height="533" class="absolute inset-0 h-full w-full object-cover" src="./images/projects/portfolio-development.webp" alt="Laptop met broncode voor een website" loading="lazy" /><figcaption class="sr-only">Webontwikkeling op een laptop. Foto door Christopher Gower via Unsplash.</figcaption></figure>
-              <section><p class="mb-6 text-[10px] tracking-widest text-slate-600 dark:text-slate-300">EINDRESULTAAT</p><h2 id="eindresultaat" class="mb-5 text-2xl font-medium sm:text-3xl">Wat heeft het project opgeleverd?</h2><p class="max-w-2xl leading-relaxed text-slate-600 dark:text-slate-300">Het resultaat is een samenhangende portfoliosite met een homepagina, projectoverzicht, meerdere detailcases en een contactpagina. De site schaalt mee met verschillende apparaten en gebruikt een herkenbare huisstijl rond mijn eigen logo. Tijdens de opbouw verbeterde ik mijn kennis van HTML, responsive ontwerp en gestructureerd werken.</p></section>
-            </section>
-          </section>
-        </main>
-
-        <aside class="border-t border-slate-800 dark:border-slate-600 bg-slate-100 dark:bg-slate-800 p-6 md:grid md:grid-cols-2 md:gap-x-12 lg:block lg:border-t-0">
-          <p class="mb-6 text-[10px] tracking-widest text-slate-600 dark:text-slate-300 md:col-span-2 lg:col-span-1">PROJECTGEGEVENS</p>
-          <dl class="mb-8"><dt class="pt-3 text-[10px] uppercase text-slate-600 dark:text-slate-300">Rol</dt><dd class="m-0 border-b border-slate-300 dark:border-slate-700 pb-3 text-sm">Ontwerper en ontwikkelaar</dd><dt class="pt-3 text-[10px] uppercase text-slate-600 dark:text-slate-300">Context</dt><dd class="m-0 border-b border-slate-300 dark:border-slate-700 pb-3 text-sm">Persoonlijk portfolio</dd><dt class="pt-3 text-[10px] uppercase text-slate-600 dark:text-slate-300">Tools</dt><dd class="m-0 border-b border-slate-300 dark:border-slate-700 pb-3 text-sm">HTML, Tailwind CSS en Git</dd><dt class="pt-3 text-[10px] uppercase text-slate-600 dark:text-slate-300">Type</dt><dd class="m-0 border-b border-slate-300 dark:border-slate-700 pb-3 text-sm">Webontwikkeling</dd></dl>
-          <a class="block h-fit w-full border border-brand-700 bg-brand-600 px-4 py-3 text-center text-sm text-white hover:bg-brand-700" href="./contact.html">Vraag over dit project</a>
-        </aside>
+        <button id="theme-toggle" type="button" aria-pressed="false" class="ml-auto cursor-pointer rounded-md border border-ink-300 px-3 py-2 text-xs font-medium text-ink-700 hover:border-ink-500 sm:ml-0 dark:border-ink-700 dark:text-ink-200"><span id="theme-toggle-label">Donkere modus</span></button>
       </div>
+    </header>
+    <main id="hoofdinhoud" tabindex="-1">
+      <article>
+        <header class="container-site pb-10 pt-10 md:pt-16">
+          <nav aria-label="Kruimelpad" class="text-sm text-ink-500 dark:text-ink-400"><a class="hover:text-ink-900 hover:underline dark:hover:text-white" href="./portfolio.html">Projecten</a> <span aria-hidden="true">/</span> <span aria-current="page">Project 04</span></nav>
+          <p class="cable-tag mt-8" style="--cable: var(--color-cable-yellow)">Development en systemen</p>
+          <h1 class="mt-3 max-w-4xl text-4xl font-semibold tracking-tight sm:text-5xl lg:text-6xl">Opbouw portfoliosite</h1>
+          <p class="lead mt-5 max-w-2xl">Ontwerp en realisatie van een responsieve website waarop mijn technische profiel en projecten helder worden gepresenteerd.</p>
+          <dl class="mt-10 grid gap-6 border-t border-ink-200 pt-6 text-sm sm:grid-cols-3 dark:border-ink-800">
+            <div><dt class="text-ink-500 dark:text-ink-400">Context</dt><dd class="mt-1 font-medium">Eigen project</dd></div>
+            <div><dt class="text-ink-500 dark:text-ink-400">Categorie</dt><dd class="mt-1 font-medium">Development en systemen</dd></div>
+            <div><dt class="text-ink-500 dark:text-ink-400">Tools en technieken</dt><dd class="mt-1 font-medium">HTML, Tailwind CSS, JavaScript</dd></div>
+          </dl>
+        </header>
 
-      <footer class="flex flex-col items-start gap-3 border-t border-slate-800 dark:border-slate-600 px-6 py-5 text-xs text-slate-600 dark:text-slate-300 sm:min-h-[72px] sm:flex-row sm:items-center sm:justify-between"><p>&copy; <span id="current-year">2026</span> Jurre Claessens</p><p><a href="mailto:jurre.claessens@student.ap.be">jurre.claessens@student.ap.be</a></p></footer>
-    </div>
+        <figure class="container-site">
+          <div class="photo aspect-[16/9] md:aspect-[21/9]"><img fetchpriority="high" width="1280" height="1600" src="./images/projects/portfolio-hero.webp" alt="Scherm met een moderne website-interface" /></div>
+          <figcaption class="mt-3 text-xs text-ink-500 dark:text-ink-400">Ontwerp van een digitale interface. Foto door Daniel Korpai via Unsplash.</figcaption>
+        </figure>
+
+        <section aria-labelledby="probleem-en-doel" class="container-site grid gap-6 py-16 md:grid-cols-[1fr_2fr] md:gap-16 md:py-20">
+          <h2 id="probleem-en-doel" class="section-title">Probleem en doel</h2>
+          <p class="prose-body text-lg">Ik wilde mijn stage- en schoolprojecten op één professionele plek verzamelen. De website moest overzichtelijk zijn, goed werken op verschillende schermgroottes en bezoekers snel naar relevante informatie leiden. Daarbij koos ik bewust voor een semantische structuur en een consistente visuele stijl.</p>
+        </section>
+
+        <section aria-labelledby="aanpak" class="border-y border-ink-200 bg-ink-100/60 py-16 md:py-20 dark:border-ink-800 dark:bg-ink-900/50">
+          <div class="container-site">
+            <h2 id="aanpak" class="section-title">Aanpak</h2>
+            <ol class="mt-10 grid gap-5 md:grid-cols-3">
+            <li class="rounded-lg border border-ink-200 bg-white p-6 dark:border-ink-800 dark:bg-ink-900">
+              <span class="font-display text-sm font-semibold text-brand-600 dark:text-brand-400">Stap 1</span>
+              <h3 class="mt-2 text-xl font-semibold">Structuur</h3>
+              <p class="mt-3 text-sm leading-relaxed text-ink-600 dark:text-ink-300">Ik bepaalde de inhoud, pagina-indeling en navigatie en werkte de belangrijkste gebruikersroutes uit in wireframes.</p>
+            </li>
+            <li class="rounded-lg border border-ink-200 bg-white p-6 dark:border-ink-800 dark:bg-ink-900">
+              <span class="font-display text-sm font-semibold text-brand-600 dark:text-brand-400">Stap 2</span>
+              <h3 class="mt-2 text-xl font-semibold">Realisatie</h3>
+              <p class="mt-3 text-sm leading-relaxed text-ink-600 dark:text-ink-300">Ik bouwde de pagina’s met semantische HTML en Tailwind CSS en maakte de lay-out responsief voor mobiel en desktop.</p>
+            </li>
+            <li class="rounded-lg border border-ink-200 bg-white p-6 dark:border-ink-800 dark:bg-ink-900">
+              <span class="font-display text-sm font-semibold text-brand-600 dark:text-brand-400">Stap 3</span>
+              <h3 class="mt-2 text-xl font-semibold">Verfijning</h3>
+              <p class="mt-3 text-sm leading-relaxed text-ink-600 dark:text-ink-300">Ik vulde de site met eigen inhoud, optimaliseerde beelden en controleerde navigatie, leesbaarheid en consistentie.</p>
+            </li>
+            </ol>
+          </div>
+        </section>
+
+        <section aria-labelledby="in-beeld" class="container-site py-16">
+          <h2 id="in-beeld" class="section-title">De site in beeld</h2>
+          <section id="slideshow" aria-roledescription="carrousel" aria-label="Schermafbeeldingen van de portfoliosite" class="mt-8 overflow-hidden rounded-lg border border-ink-200 bg-white dark:border-ink-800 dark:bg-ink-900">
+            <ul class="m-0 list-none p-0" aria-live="polite">
+              <li role="group" class="slide" aria-roledescription="dia" aria-label="1 van 4">
+                <figure>
+                  <img width="1280" height="800" class="aspect-[16/10] w-full object-cover object-top" src="./images/projects/site-home.webp" alt="Homepagina van de portfoliosite met naam, korte introductie, een grote foto van netwerkkabels en knoppen naar de projecten en de contactpagina" loading="lazy" />
+                  <figcaption class="border-t border-ink-200 p-4 text-sm leading-relaxed text-ink-600 dark:border-ink-800 dark:text-ink-300">De homepagina: korte voorstelling, een foto uit de serverruimte en meteen de weg naar projecten en contact.</figcaption>
+                </figure>
+              </li>
+              <li role="group" class="slide" hidden aria-roledescription="dia" aria-label="2 van 4">
+                <figure>
+                  <img width="1280" height="800" class="aspect-[16/10] w-full object-cover object-top" src="./images/projects/site-portfolio.webp" alt="Projectenpagina met filterknoppen per categorie en zes projectkaarten met foto in drie kolommen" loading="lazy" />
+                  <figcaption class="border-t border-ink-200 p-4 text-sm leading-relaxed text-ink-600 dark:border-ink-800 dark:text-ink-300">Het projectoverzicht: de kaarten en filterknoppen worden met JavaScript opgebouwd uit een JSON-bestand en een &lt;template&gt;.</figcaption>
+                </figure>
+              </li>
+              <li role="group" class="slide" hidden aria-roledescription="dia" aria-label="3 van 4">
+                <figure>
+                  <img width="1280" height="800" class="aspect-[16/10] w-full object-cover object-top" src="./images/projects/site-dark-mode.webp" alt="Projectpagina over de serveruptime in de donkere stand, met donkere achtergrond en lichte tekst" loading="lazy" />
+                  <figcaption class="border-t border-ink-200 p-4 text-sm leading-relaxed text-ink-600 dark:border-ink-800 dark:text-ink-300">Dark mode: met de knop in de header schakel je op elke pagina tussen een lichte en een donkere stand.</figcaption>
+                </figure>
+              </li>
+              <li role="group" class="slide" hidden aria-roledescription="dia" aria-label="4 van 4">
+                <figure>
+                  <img width="1280" height="800" class="aspect-[16/10] w-full object-cover object-top" src="./images/projects/site-404.webp" alt="Foutpagina 404 in dezelfde stijl als de site, met de melding pagina niet gevonden en knoppen naar de startpagina en de projecten" loading="lazy" />
+                  <figcaption class="border-t border-ink-200 p-4 text-sm leading-relaxed text-ink-600 dark:border-ink-800 dark:text-ink-300">De eigen 404-pagina: een korte uitleg en de weg terug, in dezelfde huisstijl.</figcaption>
+                </figure>
+              </li>
+            </ul>
+            <nav aria-label="Slideshow-bediening" class="flex items-center justify-between gap-4 border-t border-ink-200 p-3 dark:border-ink-800">
+              <button type="button" data-slide="prev" class="btn btn-secondary cursor-pointer py-2">Vorige</button>
+              <p class="text-sm text-ink-600 dark:text-ink-300"><span data-slide-current>1</span> / 4</p>
+              <button type="button" data-slide="next" class="btn btn-secondary cursor-pointer py-2">Volgende</button>
+            </nav>
+          </section>
+        </section>
+        <section aria-labelledby="eindresultaat" class="container-site grid items-center gap-10 py-16 md:grid-cols-2 md:gap-16 md:py-20">
+          <figure>
+            <div class="photo aspect-[4/3]"><img width="800" height="533" src="./images/projects/portfolio-development.webp" alt="Laptop met broncode voor een website" loading="lazy" /></div>
+            <figcaption class="mt-3 text-xs text-ink-500 dark:text-ink-400">Webontwikkeling op een laptop. Foto door Christopher Gower via Unsplash.</figcaption>
+          </figure>
+          <div>
+            <h2 id="eindresultaat" class="section-title">Resultaat</h2>
+            <p class="prose-body mt-6">Het resultaat is een samenhangende portfoliosite met een homepagina, projectoverzicht, meerdere detailcases en een contactpagina. De site schaalt mee met verschillende apparaten en gebruikt een herkenbare huisstijl rond mijn eigen logo. Tijdens de opbouw verbeterde ik mijn kennis van HTML, responsive ontwerp en gestructureerd werken.</p>
+          </div>
+        </section>
+      </article>
+
+      <nav aria-label="Volgend project" class="container-site pb-20">
+        <a class="group flex flex-col gap-6 overflow-hidden rounded-lg border border-ink-200 bg-white sm:flex-row sm:items-center dark:border-ink-800 dark:bg-ink-900" href="./project-active-directory.html">
+          <span class="photo block aspect-[3/2] rounded-none sm:w-64"><img src="./images/projects/active-directory-card.webp" alt="" width="800" height="477" loading="lazy" /></span>
+          <span class="px-6 pb-6 sm:p-0">
+            <span class="block text-sm text-ink-500 dark:text-ink-400">Volgend project</span>
+            <span class="mt-1 block font-display text-2xl font-semibold group-hover:underline">Windows AD-omgeving in VMware</span>
+          </span>
+        </a>
+      </nav>
+    </main>
+    <footer class="bg-ink-900 text-ink-300 dark:bg-black/40">
+      <div class="container-site grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr]">
+        <section aria-labelledby="footer-naam">
+          <div class="flex items-center gap-3">
+            <img width="256" height="256" class="h-11 w-11 rounded-full" src="./images/jurre-claessens-logo.webp" alt="" loading="lazy" />
+            <h2 id="footer-naam" class="text-xl font-semibold text-white">Jurre Claessens</h2>
+          </div>
+          <p class="mt-4 max-w-sm text-sm leading-relaxed">Systeem- en netwerkbeheer: infrastructuur, monitoring, support en virtualisatie. Gevestigd in Sint-Antonius (Zoersel), provincie Antwerpen.</p>
+        </section>
+        <nav aria-labelledby="footer-paginas">
+          <h2 id="footer-paginas" class="text-sm font-semibold text-white">Pagina's</h2>
+          <ul class="mt-4 space-y-2.5 text-sm">
+            <li><a class="hover:text-white" href="./index.html">Home</a></li>
+            <li><a class="hover:text-white" href="./portfolio.html">Projecten</a></li>
+            <li><a class="hover:text-white" href="./index.html#over-mij">Over mij</a></li>
+            <li><a class="hover:text-white" href="./contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="footer-contact">
+          <h2 id="footer-contact" class="text-sm font-semibold text-white">Contact</h2>
+          <ul class="mt-4 space-y-2.5 text-sm">
+            <li><a class="hover:text-white" href="mailto:jurre.claessens@student.ap.be">jurre.claessens@student.ap.be</a></li>
+            <li><a class="hover:text-white" href="https://www.linkedin.com/in/jurre-claessens-59886a253/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a class="hover:text-white" href="https://github.com/JurreClaessens" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </section>
+      </div>
+      <div class="border-t border-ink-800">
+        <p class="container-site py-5 text-xs">&copy; <span id="current-year">2026</span> Jurre Claessens</p>
+      </div>
+    </footer>
   </body>
 </html>

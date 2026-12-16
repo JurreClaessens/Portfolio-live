@@ -1,23 +1,225 @@
-/* Het lettertype Arimo wordt in de <head> van elke pagina geladen (sneller dan @import). */
+/* IBM Plex Sans en IBM Plex Sans Condensed worden in de <head> van elke pagina geladen. */
 @import "tailwindcss";
 
 /* Dark mode via een klasse op <html>: js/dark-mode.js zet of verwijdert "dark". */
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --font-sans: "Arimo", sans-serif;
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+  --font-display: "IBM Plex Sans Condensed", "IBM Plex Sans", system-ui, sans-serif;
 
-  --color-brand-50: #eef6ff;
-  --color-brand-400: #2a89f1;
+  /* Merkblauw uit het JC-logo. */
+  --color-brand-50: #eaf3fe;
+  --color-brand-100: #d3e6fc;
+  --color-brand-400: #4c9cf3;
+  --color-brand-500: #2a89f1;
   --color-brand-600: #1f6ecf;
-  --color-brand-700: #2861aa;
+  --color-brand-700: #1a5aa8;
+
+  /* Grafiet: de kleur van een serverrack, voor tekst en donkere vlakken. */
+  --color-ink-50: #f4f6f8;
+  --color-ink-100: #e7ebef;
+  --color-ink-200: #d2d9e0;
+  --color-ink-300: #aab5c0;
+  --color-ink-400: #7d8a97;
+  --color-ink-500: #5c6976;
+  --color-ink-600: #45515d;
+  --color-ink-700: #2f3943;
+  --color-ink-800: #1f262e;
+  --color-ink-900: #171d23;
+  --color-ink-950: #10151a;
+
+  /* Kabelkleuren: elke projectcategorie krijgt de kleur van een patchkabel. */
+  --color-cable-blue: #2a89f1;
+  --color-cable-green: #34a96b;
+  --color-cable-yellow: #e5b521;
+  --color-cable-orange: #ea7a35;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-ink-50 font-sans text-ink-900 antialiased dark:bg-ink-950 dark:text-ink-100;
+  }
+  h1, h2, h3 {
+    @apply font-display text-balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@layer components {
+  .container-site {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+
+  /* Navigatie */
+  .nav-link {
+    @apply rounded-md px-3 py-2 text-sm font-medium text-ink-600 hover:bg-ink-100 hover:text-ink-900 dark:text-ink-300 dark:hover:bg-ink-800 dark:hover:text-white;
+  }
+  .nav-link[aria-current="page"] {
+    @apply text-ink-900 dark:text-white;
+    box-shadow: inset 0 -2px 0 var(--color-brand-500);
+    border-radius: 0.375rem 0.375rem 0 0;
+  }
+
+  /* Knoppen */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-md px-5 py-3 text-sm font-semibold transition-colors;
+  }
+  .btn-primary {
+    @apply bg-brand-600 text-white hover:bg-brand-700;
+  }
+  .btn-secondary {
+    @apply border border-ink-300 bg-white text-ink-900 hover:border-ink-500 dark:border-ink-600 dark:bg-ink-900 dark:text-white dark:hover:border-ink-400;
+  }
+  .btn-on-dark {
+    @apply border border-ink-600 text-white hover:border-ink-300;
+  }
+
+  /* Tekst */
+  .lead {
+    @apply text-lg leading-relaxed text-ink-600 dark:text-ink-300;
+  }
+  .prose-body {
+    @apply max-w-[65ch] leading-relaxed text-ink-600 dark:text-ink-300;
+  }
+  .section-title {
+    @apply text-3xl font-semibold tracking-tight sm:text-4xl;
+  }
+
+  /* Kabelkleur als categorielabel */
+  .cable-tag {
+    @apply inline-flex items-center gap-2 text-sm font-medium text-ink-600 dark:text-ink-300;
+  }
+  .cable-tag::before {
+    content: "";
+    @apply inline-block h-2.5 w-2.5 rounded-full;
+    background: var(--cable, var(--color-cable-blue));
+  }
+
+  /* Foto's */
+  .photo {
+    @apply overflow-hidden rounded-lg bg-ink-200 dark:bg-ink-800;
+  }
+  .photo img {
+    @apply h-full w-full object-cover;
+  }
+
+  /* Projectkaart */
+  .project-card {
+    @apply flex flex-col overflow-hidden rounded-lg border border-ink-200 bg-white dark:border-ink-800 dark:bg-ink-900;
+  }
+  .project-card img {
+    @apply aspect-[3/2] w-full object-cover transition-transform duration-500;
+  }
+  .project-card:hover img {
+    transform: scale(1.03);
+  }
+  .project-card:has(a:focus-visible) {
+    outline: 3px solid var(--color-brand-400);
+    outline-offset: 2px;
+  }
+
+  /* Filterknoppen op de portfoliopagina */
+  .filter-chip {
+    @apply inline-flex cursor-pointer items-center gap-2 rounded-full border border-ink-300 bg-white px-4 py-2 text-sm font-medium text-ink-700 hover:border-ink-500 dark:border-ink-700 dark:bg-ink-900 dark:text-ink-200;
+  }
+  .filter-chip[aria-pressed="true"] {
+    @apply border-ink-900 bg-ink-900 text-white dark:border-white dark:bg-white dark:text-ink-950;
+  }
+
+  /* Formulieren */
+  .field {
+    @apply w-full rounded-md border border-ink-300 bg-white px-3.5 py-3 text-base text-ink-900 placeholder:text-ink-400 focus:border-brand-500 dark:border-ink-700 dark:bg-ink-900 dark:text-white;
+  }
+}
+
+/* ---------- Patchpaneel ----------
+   Het herkenbare element van de site: elk project is een poort in een
+   patchpaneel, met een LED in de kabelkleur van de categorie. */
+.patch-panel {
+  background:
+    linear-gradient(180deg, rgb(255 255 255 / 0.04), transparent 40%),
+    var(--color-ink-900);
+  border: 1px solid var(--color-ink-700);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.06);
+}
+.panel-screw {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, var(--color-ink-300), var(--color-ink-600));
+}
+.port {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 0.875rem;
+  border-radius: 0.375rem;
+  color: var(--color-ink-200);
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+.port:hover {
+  background: rgb(255 255 255 / 0.05);
+}
+.port-jack {
+  position: relative;
+  height: 46px;
+  width: 54px;
+  background: #07090b;
+  border: 2px solid var(--color-ink-600);
+  clip-path: polygon(0 0, 100% 0, 100% 72%, 72% 72%, 72% 100%, 28% 100%, 28% 72%, 0 72%);
+}
+.port-jack::after {
+  /* De koperen contacten in de poort */
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: 8px;
+  right: 8px;
+  height: 7px;
+  background: repeating-linear-gradient(90deg, #b48a3c 0 2px, transparent 2px 4.5px);
+  opacity: 0.8;
+}
+.port-led {
+  position: absolute;
+  top: 0.875rem;
+  left: calc(0.875rem + 62px);
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--cable);
+  box-shadow: 0 0 10px var(--cable);
+  animation: led-on 0.5s ease-out both;
+  animation-delay: calc(var(--i, 0) * 120ms + 300ms);
+}
+.port:hover .port-led {
+  animation: led-blink 0.6s steps(2) infinite;
+}
+@keyframes led-on {
+  from {
+    background: var(--color-ink-700);
+    box-shadow: none;
+  }
+}
+@keyframes led-blink {
+  50% {
+    opacity: 0.25;
+  }
 }
 
 /* Leaflet-popup volgt de donkere stand. */
 .dark .leaflet-popup-content-wrapper,
 .dark .leaflet-popup-tip {
-  background-color: var(--color-slate-800);
-  color: var(--color-slate-100);
+  background-color: var(--color-ink-800);
+  color: var(--color-ink-100);
 }
 
 /* Skip-link: onzichtbaar tot hij focus krijgt met het toetsenbord. */
@@ -27,6 +229,7 @@
   left: 0.5rem;
   z-index: 1000;
   padding: 0.75rem 1rem;
+  border-radius: 0.375rem;
   background-color: var(--color-brand-600);
   color: #fff;
   font-size: 0.875rem;
@@ -43,4 +246,16 @@
 }
 #hoofdinhoud:focus {
   outline: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
 }

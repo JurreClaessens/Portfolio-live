@@ -23,7 +23,7 @@
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;500;600;700&amp;display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" />
     <link rel="stylesheet" href="./CSS/tailwind.css" />
     <script src="./js/dark-mode.js"></script>
     <script src="./js/script.js" defer></script>
@@ -31,53 +31,94 @@
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
     <script src="./js/contact.js" defer></script>
     <script src="./js/map.js" defer></script>
+  
+  
+  
+  
   </head>
-  <body class="m-0 bg-slate-950 font-sans text-slate-900 dark:text-slate-100">
+  <body>
     <a class="skip-link" href="#hoofdinhoud">Naar de hoofdinhoud</a>
-    <div class="mx-2.5 my-2.5 min-h-[calc(100vh-20px)] border border-slate-800 dark:border-slate-600 bg-white dark:bg-slate-900 sm:mx-4 sm:my-4 lg:mx-auto lg:my-5 lg:max-w-7xl">
-      <header class="flex flex-wrap items-center gap-4 border-b border-slate-800 dark:border-slate-600 p-3.5 sm:gap-10 sm:px-6">
-        <a class="h-12 w-12 overflow-hidden rounded-full border border-slate-800 dark:border-slate-600" href="./index.html" aria-label="Naar de homepagina">
-          <img width="256" height="256" class="h-full w-full object-cover" src="./images/jurre-claessens-logo.webp" alt="Logo van Jurre Claessens" />
+    <header class="sticky top-0 z-50 border-b border-ink-200 bg-ink-50/90 backdrop-blur dark:border-ink-800 dark:bg-ink-950/90">
+      <div class="container-site flex flex-wrap items-center gap-x-6 gap-y-2 py-3">
+        <a class="flex items-center gap-3 rounded-md" href="./index.html">
+          <img width="256" height="256" class="h-10 w-10 rounded-full" src="./images/jurre-claessens-logo.webp" alt="" />
+          <span class="leading-tight"><span class="block font-display text-lg font-semibold">Jurre Claessens</span><span class="block text-xs text-ink-500 dark:text-ink-400">Systeem- en netwerkbeheer</span></span>
         </a>
-        <nav aria-label="Hoofdnavigatie" class="order-2 grid w-full grid-cols-2 border border-slate-800 dark:border-slate-600 sm:order-none sm:ml-auto sm:flex sm:w-auto sm:border-0">
-          <a class="border-b border-r border-slate-300 dark:border-slate-700 px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm" href="./index.html">Home</a><a class="border-b border-slate-300 dark:border-slate-700 px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm" href="./portfolio.html">Portfolio</a><a class="border-r border-slate-300 dark:border-slate-700 px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm" href="./project.html">Project</a><a class="bg-brand-600 text-white px-2 py-2.5 text-center text-xs sm:border sm:border-slate-800 sm:dark:border-slate-600 sm:px-3.5 sm:text-sm" href="./contact.html">Contact</a>
+        <nav aria-label="Hoofdnavigatie" class="order-3 -mx-3 flex w-full gap-1 overflow-x-auto sm:order-none sm:mx-0 sm:ml-auto sm:w-auto">
+          <a class="nav-link" href="./index.html">Home</a><a class="nav-link" href="./portfolio.html">Projecten</a><a class="nav-link" href="./index.html#over-mij">Over mij</a><a class="nav-link" href="./contact.html" aria-current="page">Contact</a>
         </nav>
-        <button id="theme-toggle" type="button" aria-pressed="false" class="ml-auto cursor-pointer border border-slate-800 dark:border-slate-600 px-3 py-2 text-xs sm:ml-0 sm:text-sm"><span id="theme-toggle-label">Donkere modus</span></button>
-      </header>
-
-      <div class="grid lg:grid-cols-[minmax(0,1fr)_260px]">
-        <main id="hoofdinhoud" tabindex="-1" class="min-w-0 lg:border-r lg:border-slate-800 lg:dark:border-slate-600">
-          <section class="min-h-[280px] border-b border-slate-800 dark:border-slate-600 px-5 py-12 sm:px-8 md:px-10 md:py-14 lg:px-12 lg:py-16">
-            <p class="mb-6 text-[10px] tracking-widest text-slate-600 dark:text-slate-300">CONTACT</p><h1 class="mb-3.5 text-4xl font-medium sm:text-5xl lg:text-7xl">Neem contact op</h1><p class="max-w-2xl text-lg leading-relaxed text-slate-600 dark:text-slate-300">Wil je meer weten over mijn projecten, een mogelijke stage bespreken of gewoon kennismaken? Laat een bericht achter of neem rechtstreeks contact met me op.</p>
-          </section>
-          <section class="px-5 py-12 sm:px-8 md:px-10 md:py-14 lg:px-12 lg:py-16">
-            <form id="contact-form" class="max-w-3xl">
-              <fieldset class="m-0 grid gap-5 border-0 p-0 sm:grid-cols-2">
-                <label class="mb-5 flex flex-col gap-2 text-sm">Naam<input class="w-full rounded-none border border-slate-800 dark:border-slate-600 bg-white dark:bg-slate-900 p-3" name="name" required placeholder="Je naam" type="text" /></label>
-                <label class="mb-5 flex flex-col gap-2 text-sm">E-mail<input class="w-full rounded-none border border-slate-800 dark:border-slate-600 bg-white dark:bg-slate-900 p-3" name="email" required placeholder="naam@voorbeeld.nl" type="email" /></label>
-              </fieldset>
-              <label class="mb-5 flex flex-col gap-2 text-sm">Onderwerp<input class="w-full rounded-none border border-slate-800 dark:border-slate-600 bg-white dark:bg-slate-900 p-3" name="subject" required placeholder="Onderwerp van je bericht" type="text" /></label>
-              <label class="mb-5 flex flex-col gap-2 text-sm">Bericht<textarea class="w-full resize-y rounded-none border border-slate-800 dark:border-slate-600 bg-white dark:bg-slate-900 p-3" name="message" required placeholder="Schrijf hier je bericht" rows="8"></textarea></label>
-              <button class="w-full cursor-pointer border border-brand-700 bg-brand-600 px-4 py-3 text-center text-sm text-white hover:bg-brand-700 sm:w-auto" type="submit">Verstuur bericht</button>
-              <p id="contact-status" class="mt-4 text-sm text-slate-600 dark:text-slate-300" role="status" aria-live="polite"></p>
-            </form>
-          </section>
-          <section aria-labelledby="locatie" class="border-t border-slate-800 dark:border-slate-600 px-5 py-12 sm:px-8 md:px-10 md:py-14 lg:px-12 lg:py-16">
-            <p class="mb-6 text-[10px] tracking-widest text-slate-600 dark:text-slate-300">LOCATIE</p>
-            <h2 id="locatie" class="mb-5 text-2xl font-medium sm:text-3xl">Waar je me vindt</h2>
-            <p class="mb-6 max-w-2xl leading-relaxed text-slate-600 dark:text-slate-300">Ik woon in Sint-Antonius, een deelgemeente van Zoersel in de provincie Antwerpen.</p>
-            <div id="map" class="relative z-0 h-80 w-full max-w-3xl border border-slate-800 dark:border-slate-600 sm:h-96" role="region" aria-label="Kaart van Sint-Antonius, Zoersel"></div>
-          </section>
-        </main>
-
-        <aside class="border-t border-slate-800 dark:border-slate-600 bg-slate-100 dark:bg-slate-800 p-6 md:grid md:grid-cols-2 md:gap-x-12 lg:block lg:border-t-0">
-          <p class="mb-6 text-[10px] tracking-widest text-slate-600 dark:text-slate-300 md:col-span-2 lg:col-span-1">CONTACTGEGEVENS</p>
-          <section aria-labelledby="direct-bereiken"><h2 id="direct-bereiken" class="mb-5 text-lg font-medium">Direct bereiken</h2><ul class="mb-10 list-none p-0"><li class="flex flex-col gap-1 border-b border-slate-300 dark:border-slate-700 py-3 text-sm"><small class="text-[10px] uppercase text-slate-600 dark:text-slate-300">E-mail</small><a href="mailto:jurre.claessens@student.ap.be">jurre.claessens@student.ap.be</a></li><li class="flex flex-col gap-1 border-b border-slate-300 dark:border-slate-700 py-3 text-sm"><small class="text-[10px] uppercase text-slate-600 dark:text-slate-300">Telefoon</small><a href="tel:+32492503075">+32492503075</a></li><li class="flex flex-col gap-1 border-b border-slate-300 dark:border-slate-700 py-3 text-sm"><small class="text-[10px] uppercase text-slate-600 dark:text-slate-300">Locatie</small><span>Sint-Antonius (Zoersel), België</span></li></ul></section>
-          <section aria-labelledby="sociale-media"><h2 id="sociale-media" class="mb-5 text-lg font-medium">Sociale media</h2><ul class="list-none p-0 text-sm"><li class="border-b border-slate-300 dark:border-slate-700 py-3"><a class="underline" href="https://www.linkedin.com/in/jurre-claessens-59886a253/" target="_blank" rel="noopener">LinkedIn</a></li><li class="border-b border-slate-300 dark:border-slate-700 py-3"><a class="underline" href="https://github.com/JurreClaessens" target="_blank" rel="noopener">GitHub</a></li></ul></section>
-        </aside>
+        <button id="theme-toggle" type="button" aria-pressed="false" class="ml-auto cursor-pointer rounded-md border border-ink-300 px-3 py-2 text-xs font-medium text-ink-700 hover:border-ink-500 sm:ml-0 dark:border-ink-700 dark:text-ink-200"><span id="theme-toggle-label">Donkere modus</span></button>
       </div>
+    </header>
+    <main id="hoofdinhoud" tabindex="-1">
+      <section class="container-site pb-10 pt-12 md:pt-20">
+        <h1 class="text-5xl font-semibold tracking-tight sm:text-6xl">Contact</h1>
+        <p class="lead mt-5 max-w-2xl">Wil je meer weten over mijn projecten, een stage of job bespreken of gewoon kennismaken? Stuur een bericht of neem rechtstreeks contact op.</p>
+      </section>
 
-      <footer class="flex flex-col items-start gap-3 border-t border-slate-800 dark:border-slate-600 px-6 py-5 text-xs text-slate-600 dark:text-slate-300 sm:min-h-[72px] sm:flex-row sm:items-center sm:justify-between"><p>&copy; <span id="current-year">2026</span> Jurre Claessens</p><p><a href="mailto:jurre.claessens@student.ap.be">jurre.claessens@student.ap.be</a></p></footer>
-    </div>
+      <section class="container-site grid items-start gap-8 pb-16 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
+        <form id="contact-form" class="rounded-lg border border-ink-200 bg-white p-6 sm:p-8 dark:border-ink-800 dark:bg-ink-900">
+          <h2 class="text-2xl font-semibold">Stuur een bericht</h2>
+          <div class="mt-6 grid gap-5 sm:grid-cols-2">
+            <label class="flex flex-col gap-2 text-sm font-medium">Naam<input class="field" name="name" required autocomplete="name" placeholder="Je naam" type="text" /></label>
+            <label class="flex flex-col gap-2 text-sm font-medium">E-mail<input class="field" name="email" required autocomplete="email" placeholder="naam@bedrijf.be" type="email" /></label>
+          </div>
+          <label class="mt-5 flex flex-col gap-2 text-sm font-medium">Onderwerp<input class="field" name="subject" required placeholder="Waarover gaat je bericht?" type="text" /></label>
+          <label class="mt-5 flex flex-col gap-2 text-sm font-medium">Bericht<textarea class="field resize-y" name="message" required placeholder="Schrijf hier je bericht" rows="7"></textarea></label>
+          <button class="btn btn-primary mt-6 w-full cursor-pointer sm:w-auto" type="submit">Bericht versturen</button>
+          <p id="contact-status" class="mt-4 text-sm text-ink-600 dark:text-ink-300" role="status" aria-live="polite"></p>
+        </form>
+
+        <aside class="patch-panel rounded-lg p-6 text-ink-200 sm:p-8">
+          <h2 class="text-2xl font-semibold text-white">Rechtstreeks</h2>
+          <ul class="mt-6 space-y-5 text-sm">
+            <li><span class="block text-ink-400">E-mail</span><a class="mt-1 block break-all font-medium text-white hover:underline" href="mailto:jurre.claessens@student.ap.be">jurre.claessens@student.ap.be</a></li>
+            <li><span class="block text-ink-400">Telefoon</span><a class="mt-1 block font-medium text-white hover:underline" href="tel:+32492503075">+32 492 50 30 75</a></li>
+            <li><span class="block text-ink-400">Locatie</span><span class="mt-1 block font-medium text-white">Sint-Antonius (Zoersel), België</span></li>
+          </ul>
+          <ul class="mt-8 flex flex-wrap gap-3 border-t border-ink-700 pt-6 text-sm">
+            <li><a class="btn btn-on-dark py-2" href="https://www.linkedin.com/in/jurre-claessens-59886a253/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a class="btn btn-on-dark py-2" href="https://github.com/JurreClaessens" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </aside>
+      </section>
+
+      <section aria-labelledby="locatie" class="container-site pb-20">
+        <h2 id="locatie" class="section-title">Waar je me vindt</h2>
+        <p class="prose-body mt-3">Ik woon in Sint-Antonius, een deelgemeente van Zoersel in de provincie Antwerpen.</p>
+        <div id="map" class="relative z-0 mt-6 h-80 w-full overflow-hidden rounded-lg border border-ink-200 sm:h-96 dark:border-ink-800" role="region" aria-label="Kaart van Sint-Antonius, Zoersel"></div>
+      </section>
+    </main>
+    <footer class="bg-ink-900 text-ink-300 dark:bg-black/40">
+      <div class="container-site grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr]">
+        <section aria-labelledby="footer-naam">
+          <div class="flex items-center gap-3">
+            <img width="256" height="256" class="h-11 w-11 rounded-full" src="./images/jurre-claessens-logo.webp" alt="" loading="lazy" />
+            <h2 id="footer-naam" class="text-xl font-semibold text-white">Jurre Claessens</h2>
+          </div>
+          <p class="mt-4 max-w-sm text-sm leading-relaxed">Systeem- en netwerkbeheer: infrastructuur, monitoring, support en virtualisatie. Gevestigd in Sint-Antonius (Zoersel), provincie Antwerpen.</p>
+        </section>
+        <nav aria-labelledby="footer-paginas">
+          <h2 id="footer-paginas" class="text-sm font-semibold text-white">Pagina's</h2>
+          <ul class="mt-4 space-y-2.5 text-sm">
+            <li><a class="hover:text-white" href="./index.html">Home</a></li>
+            <li><a class="hover:text-white" href="./portfolio.html">Projecten</a></li>
+            <li><a class="hover:text-white" href="./index.html#over-mij">Over mij</a></li>
+            <li><a class="hover:text-white" href="./contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="footer-contact">
+          <h2 id="footer-contact" class="text-sm font-semibold text-white">Contact</h2>
+          <ul class="mt-4 space-y-2.5 text-sm">
+            <li><a class="hover:text-white" href="mailto:jurre.claessens@student.ap.be">jurre.claessens@student.ap.be</a></li>
+            <li><a class="hover:text-white" href="https://www.linkedin.com/in/jurre-claessens-59886a253/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a class="hover:text-white" href="https://github.com/JurreClaessens" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </section>
+      </div>
+      <div class="border-t border-ink-800">
+        <p class="container-site py-5 text-xs">&copy; <span id="current-year">2026</span> Jurre Claessens</p>
+      </div>
+    </footer>
   </body>
 </html>
