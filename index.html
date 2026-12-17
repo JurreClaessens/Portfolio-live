@@ -23,7 +23,7 @@
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;500;600;700&amp;display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" />
     <link rel="stylesheet" href="./CSS/tailwind.css" />
     <script src="./js/dark-mode.js"></script>
     <script src="./js/script.js" defer></script>
@@ -61,71 +61,231 @@
         ]
       }
     </script>
+  
+  
+  
+  
   </head>
-  <body class="m-0 bg-slate-950 font-sans text-slate-900 dark:text-slate-100">
+  <body>
     <a class="skip-link" href="#hoofdinhoud">Naar de hoofdinhoud</a>
-    <div class="mx-2.5 my-2.5 min-h-[calc(100vh-20px)] border border-slate-800 dark:border-slate-600 bg-white dark:bg-slate-900 sm:mx-4 sm:my-4 lg:mx-auto lg:my-5 lg:min-h-[calc(100vh-40px)] lg:max-w-7xl">
-      <header class="flex flex-wrap items-center gap-4 border-b border-slate-800 dark:border-slate-600 p-3.5 sm:gap-10 sm:px-6">
-        <a class="h-12 w-12 overflow-hidden rounded-full border border-slate-800 dark:border-slate-600" href="./index.html" aria-label="Naar de homepagina">
-          <img width="256" height="256" class="h-full w-full object-cover" src="./images/jurre-claessens-logo.webp" alt="Logo van Jurre Claessens" />
+    <header class="sticky top-0 z-50 border-b border-ink-200 bg-ink-50/90 backdrop-blur dark:border-ink-800 dark:bg-ink-950/90">
+      <div class="container-site flex flex-wrap items-center gap-x-6 gap-y-2 py-3">
+        <a class="flex items-center gap-3 rounded-md" href="./index.html">
+          <img width="256" height="256" class="h-10 w-10 rounded-full" src="./images/jurre-claessens-logo.webp" alt="" />
+          <span class="leading-tight"><span class="block font-display text-lg font-semibold">Jurre Claessens</span><span class="block text-xs text-ink-500 dark:text-ink-400">Systeem- en netwerkbeheer</span></span>
         </a>
-        <nav aria-label="Hoofdnavigatie" class="order-2 grid w-full grid-cols-2 border border-slate-800 dark:border-slate-600 sm:order-none sm:ml-auto sm:flex sm:w-auto sm:border-0">
-          <a class="border-b border-r border-slate-300 dark:border-slate-700 bg-brand-600 text-white px-2 py-2.5 text-center text-xs sm:border sm:border-slate-800 sm:dark:border-slate-600 sm:px-3.5 sm:text-sm" href="./index.html">Home</a>
-          <a class="border-b border-slate-300 dark:border-slate-700 px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm" href="./portfolio.html">Portfolio</a>
-          <a class="border-r border-slate-300 dark:border-slate-700 px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm" href="./project.html">Project</a>
-          <a class="px-2 py-2.5 text-center text-xs sm:border-0 sm:px-3.5 sm:text-sm" href="./contact.html">Contact</a>
+        <nav aria-label="Hoofdnavigatie" class="order-3 -mx-3 flex w-full gap-1 overflow-x-auto sm:order-none sm:mx-0 sm:ml-auto sm:w-auto">
+          <a class="nav-link" href="./index.html" aria-current="page">Home</a><a class="nav-link" href="./portfolio.html">Projecten</a><a class="nav-link" href="./index.html#over-mij">Over mij</a><a class="nav-link" href="./contact.html">Contact</a>
         </nav>
-        <button id="theme-toggle" type="button" aria-pressed="false" class="ml-auto cursor-pointer border border-slate-800 dark:border-slate-600 px-3 py-2 text-xs sm:ml-0 sm:text-sm"><span id="theme-toggle-label">Donkere modus</span></button>
-      </header>
-
-      <div class="grid lg:grid-cols-[minmax(0,1fr)_260px]">
-        <main id="hoofdinhoud" tabindex="-1" class="min-w-0 lg:border-r lg:border-slate-800 lg:dark:border-slate-600">
-          <section class="grid min-h-[510px] items-center gap-10 border-b border-slate-800 dark:border-slate-600 px-5 py-12 sm:px-8 md:grid-cols-[1.2fr_1fr] md:px-10 md:py-14 lg:px-12 lg:py-16">
-            <header>
-              <p class="mb-6 text-[10px] tracking-widest text-slate-600 dark:text-slate-300">HOME / INTRODUCTIE</p>
-              <h1 class="mb-3.5 text-4xl font-medium sm:text-5xl lg:text-7xl">Jurre Claessens</h1>
-              <h2 class="mb-5 text-xl font-medium text-slate-600 dark:text-slate-300">Student Systeem- en Netwerkbeheer</h2>
-              <p class="max-w-2xl leading-relaxed text-slate-600 dark:text-slate-300">Ik ontwerp, configureer en ondersteun betrouwbare IT-omgevingen. Op deze website toon ik mijn ervaring met netwerkinfrastructuur, servermonitoring, ICT-support, virtualisatie en webontwikkeling.</p>
-              <nav aria-label="Snelkoppelingen" class="mt-8 flex flex-col gap-2.5 sm:flex-row">
-                <a class="border border-brand-700 bg-brand-600 px-4 py-3 text-center text-sm text-white hover:bg-brand-700" href="./portfolio.html">Bekijk portfolio</a>
-                <a class="border border-slate-800 dark:border-slate-600 bg-white dark:bg-slate-900 px-4 py-3 text-center text-sm hover:bg-brand-50 dark:hover:bg-slate-800" href="./contact.html">Neem contact op</a>
-              </nav>
-            </header>
-            <figure class="relative grid aspect-[4/5] w-full max-w-[360px] place-items-center overflow-hidden border border-slate-800 dark:border-slate-600 bg-slate-100 dark:bg-slate-800 md:max-w-none">
-                <span class="absolute h-px w-[140%] rotate-[38deg] bg-brand-400"></span>
-                <span class="absolute h-px w-[140%] -rotate-[38deg] bg-brand-400"></span>
-              <figcaption class="z-10 bg-slate-100 dark:bg-slate-800 px-2.5 py-1.5 text-[10px] text-slate-600 dark:text-slate-300">PROFIELFOTO</figcaption>
-            </figure>
-          </section>
-
-          <section class="px-5 py-12 sm:px-8 md:px-10 md:py-14 lg:px-12 lg:py-16">
-            <p class="mb-6 text-[10px] tracking-widest text-slate-600 dark:text-slate-300">KORTE VOORSTELLING</p>
-            <section aria-labelledby="over-mij" class="grid gap-6 md:grid-cols-[1fr_1.5fr] md:gap-16">
-              <h2 id="over-mij" class="mb-5 text-2xl font-medium sm:text-3xl">Over mij</h2>
-              <section aria-label="Introductietekst">
-                <p class="max-w-2xl leading-relaxed text-slate-600 dark:text-slate-300">Als student Systeem- en Netwerkbeheer werk ik graag aan infrastructuur die betrouwbaar, overzichtelijk en praktisch te beheren is. Tijdens mijn opleiding en stage deed ik ervaring op met netwerkbekabeling, monitoring, helpdeskondersteuning, Windows Server en VMware.</p>
-                <p class="mt-4 max-w-2xl leading-relaxed text-slate-600 dark:text-slate-300">Ik werk gestructureerd: ik breng eerst de situatie in kaart, voer de oplossing nauwkeurig uit en test daarna grondig. Mijn projecten tonen zowel mijn technische ontwikkeling als mijn aandacht voor duidelijke documentatie en ondersteuning van gebruikers.</p>
-              </section>
-            </section>
-          </section>
-        </main>
-
-        <aside class="border-t border-slate-800 dark:border-slate-600 bg-slate-100 dark:bg-slate-800 p-6 md:grid md:grid-cols-2 md:gap-x-12 lg:block lg:border-t-0">
-          <p class="mb-6 text-[10px] tracking-widest text-slate-600 dark:text-slate-300 md:col-span-2 lg:col-span-1">EXTRA INFORMATIE</p>
-          <section aria-labelledby="volg-mij">
-            <h2 id="volg-mij" class="mb-5 text-lg font-medium">Volg mij</h2>
-            <ul class="m-0 list-none p-0 text-sm">
-              <li class="border-b border-slate-300 dark:border-slate-700 py-3"><a class="underline" href="https://www.linkedin.com/in/jurre-claessens-59886a253/" target="_blank" rel="noopener">LinkedIn</a></li>
-              <li class="border-b border-slate-300 dark:border-slate-700 py-3"><a class="underline" href="https://github.com/JurreClaessens" target="_blank" rel="noopener">GitHub</a></li>
-              <li class="border-b border-slate-300 dark:border-slate-700 py-3"><a class="underline" href="mailto:jurre.claessens@student.ap.be">E-mail</a></li>
-            </ul>
-          </section>
-        </aside>
+        <button id="theme-toggle" type="button" aria-pressed="false" class="ml-auto cursor-pointer rounded-md border border-ink-300 px-3 py-2 text-xs font-medium text-ink-700 hover:border-ink-500 sm:ml-0 dark:border-ink-700 dark:text-ink-200"><span id="theme-toggle-label">Donkere modus</span></button>
       </div>
+    </header>
+    <main id="hoofdinhoud" tabindex="-1">
+      <section class="container-site grid items-center gap-12 pb-16 pt-12 md:grid-cols-[1.1fr_1fr] md:pt-20 lg:gap-16">
+        <div>
+          <h1 class="text-5xl font-semibold leading-[0.95] tracking-tight sm:text-6xl lg:text-8xl">Jurre<br />Claessens</h1>
+          <p class="mt-6 font-display text-2xl font-medium text-brand-600 dark:text-brand-400">Systeem- en netwerkbeheer</p>
+          <p class="lead mt-5 max-w-xl">Ik zorg voor IT-omgevingen die betrouwbaar draaien en makkelijk te beheren zijn: van de kabel in de patchkast tot de server, het monitoringdashboard en de gebruiker aan de helpdesk.</p>
+          <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+            <a class="btn btn-primary" href="./portfolio.html">Bekijk mijn projecten</a>
+            <a class="btn btn-secondary" href="./contact.html">Neem contact op</a>
+          </div>
+        </div>
+        <figure class="relative">
+          <div class="photo aspect-[4/5] md:aspect-[4/5]"><img fetchpriority="high" src="./images/projects/network-alarm-hero.webp" width="1600" height="1067" alt="Netwerkapparatuur voor een infrastructuurupgrade" /></div>
+          <figcaption class="absolute bottom-4 left-4 right-4 flex items-center gap-3 rounded-lg bg-white/95 p-3 text-sm shadow-lg dark:bg-ink-900/95">
+            <img width="256" height="256" class="h-10 w-10 rounded-full" src="./images/jurre-claessens-logo.webp" alt="" />
+            <span><span class="block font-semibold">Stage-ervaring in IT-infrastructuur</span><span class="block text-ink-500 dark:text-ink-400">Netwerk, monitoring en helpdesk</span></span>
+          </figcaption>
+        </figure>
+      </section>
 
-      <footer class="flex flex-col items-start gap-3 border-t border-slate-800 dark:border-slate-600 px-6 py-5 text-xs text-slate-600 dark:text-slate-300 sm:min-h-[72px] sm:flex-row sm:items-center sm:justify-between sm:gap-6">
-        <p>&copy; <span id="current-year">2026</span> Jurre Claessens</p><p><a href="mailto:jurre.claessens@student.ap.be">jurre.claessens@student.ap.be</a></p>
-      </footer>
-    </div>
+      <section aria-labelledby="projecten" class="container-site pb-20">
+        <div class="mb-6 flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 id="projecten" class="section-title">Projecten</h2>
+            <p class="mt-2 text-ink-600 dark:text-ink-300">Elk project is een poort. De kleur van het lampje toont het soort werk.</p>
+          </div>
+          <a class="text-sm font-semibold text-brand-700 underline-offset-4 hover:underline dark:text-brand-400" href="./portfolio.html">Alle projecten bekijken</a>
+        </div>
+        <div class="patch-panel rounded-lg p-3 sm:p-4">
+          <div class="mb-3 flex items-center justify-between px-1" aria-hidden="true"><span class="panel-screw"></span><span class="text-[11px] tracking-wide text-ink-400">JC-PATCH-01</span><span class="panel-screw"></span></div>
+          <ul class="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-6">
+            <li><a class="port" href="./project.html" style="--cable: var(--color-cable-blue); --i: 0">
+              <span class="port-jack" aria-hidden="true"></span><span class="port-led" aria-hidden="true"></span>
+              <span class="text-xs text-ink-400">Poort 01</span>
+              <span class="font-display text-base font-semibold leading-snug text-white">Netwerk- en alarmeringsupgrade</span>
+              <span class="cable-tag text-xs text-ink-300">Stage en infrastructuur</span>
+            </a></li>
+            <li><a class="port" href="./project-uptime.html" style="--cable: var(--color-cable-green); --i: 1">
+              <span class="port-jack" aria-hidden="true"></span><span class="port-led" aria-hidden="true"></span>
+              <span class="text-xs text-ink-400">Poort 02</span>
+              <span class="font-display text-base font-semibold leading-snug text-white">Dashboard voor serveruptime</span>
+              <span class="cable-tag text-xs text-ink-300">Monitoring</span>
+            </a></li>
+            <li><a class="port" href="./project-helpdesk.html" style="--cable: var(--color-cable-blue); --i: 2">
+              <span class="port-jack" aria-hidden="true"></span><span class="port-led" aria-hidden="true"></span>
+              <span class="text-xs text-ink-400">Poort 03</span>
+              <span class="font-display text-base font-semibold leading-snug text-white">First- en second-line support</span>
+              <span class="cable-tag text-xs text-ink-300">Stage en infrastructuur</span>
+            </a></li>
+            <li><a class="port" href="./project-portfolio.html" style="--cable: var(--color-cable-yellow); --i: 3">
+              <span class="port-jack" aria-hidden="true"></span><span class="port-led" aria-hidden="true"></span>
+              <span class="text-xs text-ink-400">Poort 04</span>
+              <span class="font-display text-base font-semibold leading-snug text-white">Opbouw portfoliosite</span>
+              <span class="cable-tag text-xs text-ink-300">Development en systemen</span>
+            </a></li>
+            <li><a class="port" href="./project-active-directory.html" style="--cable: var(--color-cable-yellow); --i: 4">
+              <span class="port-jack" aria-hidden="true"></span><span class="port-led" aria-hidden="true"></span>
+              <span class="text-xs text-ink-400">Poort 05</span>
+              <span class="font-display text-base font-semibold leading-snug text-white">Windows AD-omgeving in VMware</span>
+              <span class="cable-tag text-xs text-ink-300">Development en systemen</span>
+            </a></li>
+            <li><a class="port" href="./project-bedrijfsnetwerk.html" style="--cable: var(--color-cable-orange); --i: 5">
+              <span class="port-jack" aria-hidden="true"></span><span class="port-led" aria-hidden="true"></span>
+              <span class="text-xs text-ink-400">Poort 06</span>
+              <span class="font-display text-base font-semibold leading-snug text-white">Netwerk voor een fictief bedrijf</span>
+              <span class="cable-tag text-xs text-ink-300">Netwerkontwerp</span>
+            </a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section aria-labelledby="sterktes" class="border-y border-ink-200 bg-white py-20 dark:border-ink-800 dark:bg-ink-900">
+        <div class="container-site">
+          <h2 id="sterktes" class="section-title max-w-2xl">Waar ik je IT-team mee help</h2>
+          <ul class="mt-12 grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+            <li class="border-t border-ink-300 pt-5 dark:border-ink-700">
+              <h3 class="text-xl font-semibold">Netwerkinfrastructuur</h3>
+              <p class="mt-2 text-sm leading-relaxed text-ink-600 dark:text-ink-300">Bekabeling en patching uitzoeken, uitvoeren en documenteren. Bedrijfsnetwerken ontwerpen en de hardware kiezen.</p>
+              <p class="mt-3 text-sm font-medium text-ink-800 dark:text-ink-100">Patchpanelen, Cisco Packet Tracer</p>
+            </li>
+            <li class="border-t border-ink-300 pt-5 dark:border-ink-700">
+              <h3 class="text-xl font-semibold">Systeembeheer</h3>
+              <p class="mt-2 text-sm leading-relaxed text-ink-600 dark:text-ink-300">Windows Server opzetten als domeincontroller en gebruikers, groepen en rechten centraal beheren.</p>
+              <p class="mt-3 text-sm font-medium text-ink-800 dark:text-ink-100">Windows Server, Active Directory</p>
+            </li>
+            <li class="border-t border-ink-300 pt-5 dark:border-ink-700">
+              <h3 class="text-xl font-semibold">Monitoring</h3>
+              <p class="mt-2 text-sm leading-relaxed text-ink-600 dark:text-ink-300">Servers en diensten bewaken vanuit één dashboard, zodat een storing opvalt voordat gebruikers hem melden.</p>
+              <p class="mt-3 text-sm font-medium text-ink-800 dark:text-ink-100">Uptime Kuma</p>
+            </li>
+            <li class="border-t border-ink-300 pt-5 dark:border-ink-700">
+              <h3 class="text-xl font-semibold">ICT-support</h3>
+              <p class="mt-2 text-sm leading-relaxed text-ink-600 dark:text-ink-300">Problemen met hardware, software en accounts vaststellen, oplossen of met de juiste informatie doorgeven.</p>
+              <p class="mt-3 text-sm font-medium text-ink-800 dark:text-ink-100">First- en second-line support</p>
+            </li>
+            <li class="border-t border-ink-300 pt-5 dark:border-ink-700">
+              <h3 class="text-xl font-semibold">Virtualisatie</h3>
+              <p class="mt-2 text-sm leading-relaxed text-ink-600 dark:text-ink-300">Test- en oefenomgevingen bouwen zonder fysieke servers, zodat je veilig kunt proberen en terugzetten.</p>
+              <p class="mt-3 text-sm font-medium text-ink-800 dark:text-ink-100">VMware</p>
+            </li>
+            <li class="border-t border-ink-300 pt-5 dark:border-ink-700">
+              <h3 class="text-xl font-semibold">Webontwikkeling</h3>
+              <p class="mt-2 text-sm leading-relaxed text-ink-600 dark:text-ink-300">Toegankelijke, responsieve websites bouwen, zoals deze portfoliosite.</p>
+              <p class="mt-3 text-sm font-medium text-ink-800 dark:text-ink-100">HTML, Tailwind CSS, JavaScript</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section aria-labelledby="uitgelicht" class="container-site py-20">
+        <h2 id="uitgelicht" class="section-title">Uitgelicht</h2>
+        <p class="mt-2 max-w-2xl text-ink-600 dark:text-ink-300">Drie projecten die tonen hoe ik werk: eerst in kaart brengen, dan nauwkeurig uitvoeren en daarna grondig testen.</p>
+        <div class="mt-10 grid gap-6 md:grid-cols-3">
+          <article class="project-card">
+            <a class="photo block rounded-none" href="./project.html" tabindex="-1" aria-hidden="true"><img src="./images/projects/network-alarm-card.webp" alt="" width="800" height="533" loading="lazy" /></a>
+            <div class="flex flex-1 flex-col p-5 sm:p-6">
+              <p class="cable-tag" style="--cable: var(--color-cable-blue)">Stage en infrastructuur</p>
+              <h3 class="mt-3 text-xl font-semibold"><a href="./project.html">Netwerk- en alarmeringsupgrade</a></h3>
+              <p class="mt-2 text-sm leading-relaxed text-ink-600 dark:text-ink-300">Tijdens mijn stage in een woonzorgcentrum bracht ik de patchingen voor een nieuw alarmeringssysteem in kaart, voerde ik ze uit en testte ik het systeem grondig.</p>
+            </div>
+          </article>
+          <article class="project-card">
+            <a class="photo block rounded-none" href="./project-uptime.html" tabindex="-1" aria-hidden="true"><img src="./images/projects/uptime-dashboard.webp" alt="" width="800" height="533" loading="lazy" /></a>
+            <div class="flex flex-1 flex-col p-5 sm:p-6">
+              <p class="cable-tag" style="--cable: var(--color-cable-green)">Monitoring</p>
+              <h3 class="mt-3 text-xl font-semibold"><a href="./project-uptime.html">Dashboard voor serveruptime</a></h3>
+              <p class="mt-2 text-sm leading-relaxed text-ink-600 dark:text-ink-300">Geïnspireerd door een dashboard op mijn stage bouwde ik met Uptime Kuma een monitoringomgeving voor print-, intranet-, web- en back-upservers.</p>
+            </div>
+          </article>
+          <article class="project-card">
+            <a class="photo block rounded-none" href="./project-active-directory.html" tabindex="-1" aria-hidden="true"><img src="./images/projects/active-directory-card.webp" alt="" width="800" height="477" loading="lazy" /></a>
+            <div class="flex flex-1 flex-col p-5 sm:p-6">
+              <p class="cable-tag" style="--cable: var(--color-cable-yellow)">Development en systemen</p>
+              <h3 class="mt-3 text-xl font-semibold"><a href="./project-active-directory.html">Windows AD-omgeving in VMware</a></h3>
+              <p class="mt-2 text-sm leading-relaxed text-ink-600 dark:text-ink-300">Voor de lessen serverbeheer bouwde ik in VMware een virtuele Windows-domeinomgeving om Active Directory, gebruikers, groepen en centraal beheer te oefenen.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="over-mij" aria-labelledby="over-mij-titel" class="scroll-mt-24 border-t border-ink-200 py-20 dark:border-ink-800">
+        <div class="container-site grid items-start gap-12 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-20">
+          <!-- Vervang deze afbeelding door een eigen portretfoto: images/profiel.webp (bv. 800 x 1000 pixels). -->
+          <figure class="photo grid aspect-[4/5] max-w-sm place-items-center bg-ink-900 md:max-w-none dark:bg-ink-900">
+            <img class="!h-auto !w-1/2 rounded-full !object-contain" width="256" height="256" src="./images/jurre-claessens-logo.webp" alt="Logo van Jurre Claessens" loading="lazy" />
+          </figure>
+          <div>
+            <h2 id="over-mij-titel" class="section-title">Over mij</h2>
+            <p class="prose-body mt-6">Ik werk graag aan infrastructuur die betrouwbaar, overzichtelijk en praktisch te beheren is. Tijdens mijn opleiding en stage deed ik ervaring op met netwerkbekabeling, monitoring, helpdeskondersteuning, Windows Server en VMware.</p>
+            <p class="prose-body mt-4">Ik werk gestructureerd: ik breng eerst de situatie in kaart, voer de oplossing nauwkeurig uit en test daarna grondig. Duidelijke documentatie en een vlotte ondersteuning van gebruikers vind ik net zo belangrijk als de techniek zelf.</p>
+            <dl class="mt-10 grid gap-6 border-t border-ink-200 pt-8 text-sm sm:grid-cols-3 dark:border-ink-800">
+              <div><dt class="text-ink-500 dark:text-ink-400">Opleiding</dt><dd class="mt-1 font-medium">Systeem- en Netwerkbeheer, AP Hogeschool Antwerpen</dd></div>
+              <div><dt class="text-ink-500 dark:text-ink-400">Stage</dt><dd class="mt-1 font-medium">ICT-afdeling van een woonzorgcentrum</dd></div>
+              <div><dt class="text-ink-500 dark:text-ink-400">Woonplaats</dt><dd class="mt-1 font-medium">Sint-Antonius (Zoersel)</dd></div>
+            </dl>
+            <ul class="mt-8 flex flex-wrap gap-3 text-sm">
+              <li><a class="btn btn-secondary" href="https://www.linkedin.com/in/jurre-claessens-59886a253/" target="_blank" rel="noopener">LinkedIn</a></li>
+              <li><a class="btn btn-secondary" href="https://github.com/JurreClaessens" target="_blank" rel="noopener">GitHub</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="samenwerken" class="container-site pb-20">
+        <div class="patch-panel flex flex-col gap-8 rounded-lg px-6 py-12 sm:px-12 md:flex-row md:items-center md:justify-between">
+          <div>
+            <h2 id="samenwerken" class="text-3xl font-semibold text-white sm:text-4xl">Zoek je versterking voor je IT-team?</h2>
+            <p class="mt-3 max-w-xl text-ink-300">Ik vertel je graag meer over mijn projecten en wat ik voor jouw organisatie kan doen.</p>
+          </div>
+          <div class="flex flex-col gap-3 sm:flex-row">
+            <a class="btn btn-primary" href="mailto:jurre.claessens@student.ap.be">Stuur een e-mail</a>
+            <a class="btn btn-on-dark" href="./contact.html">Naar de contactpagina</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="bg-ink-900 text-ink-300 dark:bg-black/40">
+      <div class="container-site grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr]">
+        <section aria-labelledby="footer-naam">
+          <div class="flex items-center gap-3">
+            <img width="256" height="256" class="h-11 w-11 rounded-full" src="./images/jurre-claessens-logo.webp" alt="" loading="lazy" />
+            <h2 id="footer-naam" class="text-xl font-semibold text-white">Jurre Claessens</h2>
+          </div>
+          <p class="mt-4 max-w-sm text-sm leading-relaxed">Systeem- en netwerkbeheer: infrastructuur, monitoring, support en virtualisatie. Gevestigd in Sint-Antonius (Zoersel), provincie Antwerpen.</p>
+        </section>
+        <nav aria-labelledby="footer-paginas">
+          <h2 id="footer-paginas" class="text-sm font-semibold text-white">Pagina's</h2>
+          <ul class="mt-4 space-y-2.5 text-sm">
+            <li><a class="hover:text-white" href="./index.html">Home</a></li>
+            <li><a class="hover:text-white" href="./portfolio.html">Projecten</a></li>
+            <li><a class="hover:text-white" href="./index.html#over-mij">Over mij</a></li>
+            <li><a class="hover:text-white" href="./contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="footer-contact">
+          <h2 id="footer-contact" class="text-sm font-semibold text-white">Contact</h2>
+          <ul class="mt-4 space-y-2.5 text-sm">
+            <li><a class="hover:text-white" href="mailto:jurre.claessens@student.ap.be">jurre.claessens@student.ap.be</a></li>
+            <li><a class="hover:text-white" href="https://www.linkedin.com/in/jurre-claessens-59886a253/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a class="hover:text-white" href="https://github.com/JurreClaessens" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </section>
+      </div>
+      <div class="border-t border-ink-800">
+        <p class="container-site py-5 text-xs">&copy; <span id="current-year">2026</span> Jurre Claessens</p>
+      </div>
+    </footer>
   </body>
 </html>

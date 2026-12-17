@@ -2,19 +2,23 @@
   "categories": [
     {
       "id": "stage-infrastructuur",
-      "label": "Stage en infrastructuur"
+      "label": "Stage en infrastructuur",
+      "cable": "blue"
     },
     {
       "id": "monitoring",
-      "label": "Monitoring"
+      "label": "Monitoring",
+      "cable": "green"
     },
     {
       "id": "development-systemen",
-      "label": "Development en systemen"
+      "label": "Development en systemen",
+      "cable": "yellow"
     },
     {
       "id": "netwerkontwerp",
-      "label": "Netwerkontwerp"
+      "label": "Netwerkontwerp",
+      "cable": "orange"
     }
   ],
   "projects": [
